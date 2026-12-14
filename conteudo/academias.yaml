@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=./schemas/academias.schema.json
+academias:
+  - id: idiomas
+    titulo: Idiomas
+    descricao: Inglês do zero à conversa, com pronúncia, escuta e prática a cada tela.

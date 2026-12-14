@@ -1,7 +1,5 @@
-.git/
 .gstack/
-node_modules/
-test-results/
-playwright-report/
-tests/
-assets/videos
+tools/**/bin/
+tools/**/obj/
+web/node_modules/
+web/dist/

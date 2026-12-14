@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://treinamentos.daten.com.br/schemas/simulacao.schema.json",
+  "title": "Simulação de inspeção",
+  "description": "conteudo/cursos/<id>/simulacoes/*.json, citado por uma tela tipo: simulacao. A pessoa marca, classifica e decide; a correção é no servidor.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["titulo", "palco", "classes", "pontos"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "tipo": { "const": "inspecao", "default": "inspecao" },
+    "titulo": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "subtitulo": { "type": "string", "maxLength": 1000 },
+    "minutos": { "type": "integer", "minimum": 1, "maximum": 120, "default": 5 },
+    "notaMinima": { "type": "integer", "minimum": 1, "maximum": 100, "default": 70 },
+    "tolerancia": { "type": "integer", "minimum": 0, "maximum": 100, "default": 6, "description": "Folga, em unidades do desenho, para a marcação contar no ponto." },
+    "permitirCaixa": { "type": "boolean", "description": "Deixa marcar arrastando uma região (padrão: sim se algum ponto usa caixa)." },
+    "licao": { "type": "string", "maxLength": 1000, "description": "Mensagem final do resultado." },
+    "palco": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cenario": { "enum": ["placa", "monitor"], "description": "Desenho embutido. placa: 800×560, área [30,30,770,530]. monitor: 1000×680, área [90,44,910,504], com padrões de teste." },
+        "imagem": { "type": "string", "pattern": "^midia/", "description": "Foto da peça (em vez de cenario)." },
+        "largura": { "type": "integer", "description": "Só com imagem." },
+        "altura": { "type": "integer", "description": "Só com imagem." },
+        "area": { "type": "array", "items": { "type": "integer" }, "minItems": 4, "maxItems": 4, "description": "Só com imagem: [x1, y1, x2, y2] onde vale marcar." },
+        "lupa": { "type": "array", "items": { "type": "integer", "minimum": 2, "maximum": 10 }, "default": [2, 3, 4] },
+        "foraDaArea": { "type": "string", "maxLength": 300 },
+        "variantes": {
+          "type": "array",
+          "description": "Só com imagem: vistas alternativas (outra foto da mesma peça).",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "imagem"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+              "titulo": { "type": "string" },
+              "cor": { "type": "string" },
+              "imagem": { "type": "string", "pattern": "^midia/" },
+              "dica": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "classes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 10,
+      "description": "O que a pessoa pode escolher para cada marcação. Exatamente uma com aceitavel: true.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "titulo"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "titulo": { "type": "string", "minLength": 1 },
+          "curto": { "type": "string" },
+          "aceitavel": { "type": "boolean" }
+        }
+      }
+    },
+    "criterios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["classe", "titulo", "texto"],
+        "properties": { "classe": { "type": "string" }, "titulo": { "type": "string" }, "texto": { "type": "string" } }
+      }
+    },
+    "pontos": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "description": "Defeitos (defeito: true, padrão) e distratores aceitáveis (defeito: false). Com cenario, use as coordenadas do desenho embutido.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "rotulo"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "x": { "type": "integer" },
+          "y": { "type": "integer" },
+          "r": { "type": "integer", "minimum": 3, "maximum": 300 },
+          "caixa": { "type": "array", "items": { "type": "integer" }, "minItems": 4, "maxItems": 4, "description": "[x1, y1, x2, y2], em vez de x/y/r." },
+          "defeito": { "type": "boolean", "default": true },
+          "classe": { "type": "string", "description": "Classe certa (defeito: false usa a aceitável)." },
+          "rotulo": { "type": "string", "maxLength": 120 },
+          "acerto": { "type": "string", "description": "Obrigatório em defeito: retorno ao classificar certo." },
+          "erro": { "type": "string" },
+          "porClasse": { "type": "object", "additionalProperties": { "type": "string" }, "description": "Retorno específico quando a pessoa escolhe cada classe errada." },
+          "naoEncontrado": { "type": "string", "description": "Obrigatório em defeito: explicação no resultado quando a pessoa não acha." },
+          "falsoPositivo": { "type": "string", "description": "Obrigatório em distrator: por que é aceitável." },
+          "dica": { "type": "string" },
+          "variante": { "type": "string", "description": "Padrão do monitor (branco, preto, vermelho, verde, azul, cinza, gradiente, grade) ou variante da imagem em que o defeito aparece." }
+        }
+      }
+    },
+    "decisao": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pergunta", "acoes"],
+      "properties": {
+        "pergunta": { "type": "string" },
+        "acoes": { "$ref": "#/$defs/opcoes" },
+        "porques": { "$ref": "#/$defs/opcoes" }
+      }
+    },
+    "marcacaoVazia": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "defeito": { "type": "string", "description": "Retorno quando marca defeito onde não há nada." },
+        "aceitavel": { "type": "string", "description": "Retorno quando marca aceitável onde não há nada." }
+      }
+    }
+  },
+  "$defs": {
+    "opcoes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "description": "Exatamente uma com correta: true.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["texto"],
+        "properties": { "texto": { "type": "string" }, "correta": { "type": "boolean" }, "explicacao": { "type": "string" } }
+      }
+    }
+  }
+}

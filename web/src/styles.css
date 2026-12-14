@@ -1,0 +1,3 @@
+/* Ajustes da aplicação sobre o design system portado do protótipo (styles/core.css, ds.css, entrada.css). */
+.noscript { padding: 24px; font-family: var(--f-ui); }
+.en-form-col .en-login { margin-top: 20px; }

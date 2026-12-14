@@ -1,0 +1,39 @@
+<div class="page page-narrow">
+  <header class="page-head">
+    <div class="row gap-16">
+      <td-avatar [nome]="sessao.usuario()?.nome ?? ''" [tamanho]="56" />
+      <div>
+        <h1 class="page-title">{{ sessao.usuario()?.nome }}</h1>
+        <p class="page-sub">Seu estudo fica salvo neste navegador.</p>
+      </div>
+    </div>
+  </header>
+
+  @if (aviso(); as a) {
+    <p class="aviso" role="status">{{ a }}</p>
+  }
+
+  <section class="section" aria-labelledby="titulo-nome">
+    <div class="section-head"><h2 class="section-title" id="titulo-nome">Seu nome</h2></div>
+    <p class="t-13 ink-3">Aparece no topo e nos certificados das formações que você concluir.</p>
+    <form class="row gap-8 mt-12" (submit)="$event.preventDefault(); salvarNome()">
+      <input class="input grow" aria-label="Seu nome" maxlength="80" [value]="nome()" (input)="nome.set($any($event.target).value)" />
+      <button type="submit" class="btn btn-primary" [disabled]="salvando() || !nome().trim()" data-acao="salvar-nome">Salvar</button>
+    </form>
+  </section>
+
+  <section class="section" aria-labelledby="titulo-estudo">
+    <div class="section-head"><h2 class="section-title" id="titulo-estudo">Levar o estudo para outro aparelho</h2></div>
+    <p class="t-14 ink-2 uso-txt">
+      Progresso, provas, XP e conquistas ficam no armazenamento deste navegador. Baixe o arquivo do estudo e carregue-o
+      no outro navegador para continuar de onde parou. Limpar os dados do navegador apaga o estudo: guarde o arquivo.
+    </p>
+    <div class="row gap-8 mt-12">
+      <button type="button" class="btn" (click)="baixar()" data-acao="exportar"><td-icone nome="download" [tamanho]="16" />Baixar meu estudo</button>
+      <label class="btn">
+        <td-icone nome="upload" [tamanho]="16" />Carregar arquivo
+        <input type="file" accept="application/json,.json" class="sr-only" (change)="carregarArquivo($event)" />
+      </label>
+    </div>
+  </section>
+</div>

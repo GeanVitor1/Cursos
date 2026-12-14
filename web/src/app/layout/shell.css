@@ -1,0 +1,17 @@
+.grow { flex: 1; }
+.logo-sm { align-items: center; color: var(--ink); }
+.conta { position: relative; }
+.conta-menu {
+  position: absolute; right: 0; top: calc(100% + 8px); width: 260px; z-index: 40;
+}
+.brand { color: var(--ink); }
+.sino { position: relative; }
+.sino-n {
+  position: absolute; top: 4px; right: 2px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px;
+  background: var(--copper); color: var(--on-copper); font-size: 10.5px; font-weight: 600; line-height: 16px; text-align: center;
+}
+
+/* Aviso de tempo de uso (LGPD), até a pessoa dizer "Entendi". */
+.aviso-uso, .aviso-visao { margin: 16px 24px 0; align-items: center; flex-wrap: wrap; }
+.aviso-uso p, .aviso-visao p { flex: 1 1 240px; margin: 0; }
+@media (max-width: 640px) { .aviso-uso, .aviso-visao { margin: 12px 12px 0; } }

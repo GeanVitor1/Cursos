@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://treinamentos.daten.com.br/schemas/academias.schema.json",
+  "title": "Academias",
+  "description": "conteudo/academias.yaml: as áreas que agrupam as trilhas.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["academias"],
+  "properties": {
+    "academias": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "titulo"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "titulo": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "descricao": { "type": "string", "maxLength": 1000 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 80 }
+  }
+}

@@ -1,0 +1,143 @@
+/* ==========================================================================================
+   Engajamento (Fase 5): Hoje (missão, nível, ritmo), conclusão com recompensa, Meu crescimento,
+   Conquistas e certificados, verificação pública. Base: protótipo (v2-colab.css, colab.css, misc.css).
+   ========================================================================================== */
+
+/* ---------- Hoje ---------- */
+.hx-head-chips { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.hx-lvl-chip {
+  display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px;
+  border: 1px solid var(--line-strong); color: var(--ink); font-size: 12.5px; font-weight: 700; white-space: nowrap;
+}
+.hx-lvl-chip:hover { border-color: var(--ink-3); }
+.xp-ink { color: var(--xp-ink); }
+
+.hx-eng {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 24px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+}
+.hx-block { display: flex; flex-direction: column; gap: 4px; padding: 20px 22px; color: var(--ink); min-width: 0; }
+.hx-eng > .hx-block:nth-child(n + 3) { border-top: 1px solid var(--line); }
+.hx-eng > .hx-block:nth-child(even) { border-left: 1px solid var(--line); }
+a.hx-block { transition: background-color var(--dur-fast) var(--ease); }
+a.hx-block:hover { background: color-mix(in srgb, var(--surface-2) 60%, transparent); }
+.hx-block-title { font-family: var(--f-display); font-size: 19px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.25; margin: 2px 0 0; }
+.hx-block-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.hx-missao.is-complete .hx-block-title { color: var(--ok); }
+.hx-missao.is-complete .meter > i { background: var(--ok); }
+.hx-nivel, .hx-ach { flex-direction: row; align-items: center; gap: 16px; }
+.hx-nivel-n, .hx-ach-name { font-family: var(--f-display); font-size: 19px; font-weight: 650; letter-spacing: -0.02em; }
+.hx-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin: 12px 0 8px; padding: 0; list-style: none; max-width: 300px; }
+.hx-week li {
+  width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
+  border: 1.5px dashed var(--line-strong); color: var(--ink-3); font-size: 12px; font-weight: 700;
+}
+.hx-week li.is-on { background: var(--streak); border: 0; color: #fff; }
+.hx-week li.is-today { box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px color-mix(in srgb, var(--streak) 45%, transparent); }
+.hx-info { display: inline-flex; vertical-align: middle; color: var(--ink-3); cursor: help; margin-left: 2px; }
+
+/* ---------- Conclusão com recompensa ---------- */
+.cc2-reward {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 24px; align-items: center;
+  margin-top: 32px; padding: 22px 24px; border-radius: 16px;
+  background: color-mix(in srgb, var(--xp-soft) 70%, var(--surface)); border: 1px solid color-mix(in srgb, var(--xp) 35%, transparent);
+}
+.cc2-xp { display: flex; align-items: baseline; gap: 4px; color: var(--xp-ink); }
+.cc2-xp-n { font-family: var(--f-display); font-size: 48px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; }
+.cc2-xp-u { font-size: 16px; font-weight: 700; }
+.cc2-gains { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.cc2-gains li { display: flex; justify-content: space-between; gap: 12px; }
+.cc2-gains b { color: var(--xp-ink); white-space: nowrap; }
+.cc2-level { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.cc-milestone {
+  display: flex; align-items: center; gap: 20px; margin-top: 16px; padding: 18px 0;
+  border-top: 1px solid var(--line); color: var(--ink);
+}
+.cc2-medal-name { font-family: var(--f-display); font-size: 20px; font-weight: 650; letter-spacing: -0.02em; }
+
+/* ---------- Medalha ---------- */
+.medalha { display: inline-flex; flex: none; --md-borda: var(--surface-3); --md-miolo: var(--surface-2); --md-glifo: var(--ink-3); }
+.medalha.is-got { --md-borda: var(--xp); --md-miolo: color-mix(in srgb, var(--xp) 22%, var(--surface)); --md-glifo: var(--xp-ink); }
+.medalha .md-borda { fill: var(--md-borda); }
+.medalha .md-miolo { fill: var(--md-miolo); stroke: color-mix(in srgb, var(--md-borda) 60%, transparent); stroke-width: 1.5; }
+.medalha .md-glifo { fill: none; stroke: var(--md-glifo); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+
+/* ---------- Meu crescimento ---------- */
+.gr2-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 0 0 24px; }
+.gr2-kpis .panel { padding: 16px 18px; }
+.gr2-kpis dd { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.gr2-kpis .kpi-value { font-size: 30px; }
+.gr2-kpis dd.gr2-nivel { flex-direction: row; align-items: center; gap: 12px; }
+.gr2-meses { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; height: 150px; margin-top: 12px; align-items: end; }
+.gr2-mes { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; height: 100%; min-width: 0; }
+.gr2-mes i { width: 100%; max-width: 36px; min-height: 2px; border-radius: 4px 4px 0 0; background: var(--xp); opacity: .85; }
+.gr2-mes-v { font-size: 11px; color: var(--ink-3); white-space: nowrap; }
+.gr2-mes-r { font-size: 12px; color: var(--ink-3); }
+.gr-tl { list-style: none; margin: 8px 0 0; padding: 0; }
+.gr-tl-item { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.gr-tl-ic { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); color: var(--ink-3); flex: none; }
+.gr-tl-item[data-tipo="conquista"] .gr-tl-ic, .gr-tl-item[data-tipo="certificado"] .gr-tl-ic { background: var(--xp-soft); color: var(--xp-ink); }
+
+/* ---------- Conquistas e certificados ---------- */
+.cq-sum { display: flex; align-items: stretch; gap: 20px; }
+.cq-sum .kpi-value { font-size: 30px; }
+.cq-cats { display: flex; flex-direction: column; }
+.cq-cat { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px 32px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.cq-cat:last-child { border-bottom: 0; }
+.cq-cat-head { padding-top: 8px; display: flex; flex-direction: column; gap: 2px; }
+.cq-medals { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px 24px; }
+.cq-item { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 10px; border-radius: 12px; }
+.cq-name { font-family: var(--f-display); font-size: 17px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.2; margin-top: 6px; }
+.cq-item:not(.is-got) .cq-name { color: var(--ink-2); }
+.cq-got { font-size: 12.5px; color: var(--ink-3); display: inline-flex; align-items: center; gap: 6px; }
+.cq-new { font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: var(--xp-soft); color: var(--xp-ink); }
+.cq-prog { display: flex; align-items: center; gap: 8px; width: 150px; }
+.cq-prog .meter { --h: 6px; flex: 1; }
+.cq-certs { display: grid; grid-template-columns: minmax(240px, 340px) minmax(0, 1fr); gap: 32px; margin-top: 16px; align-items: start; }
+.cq-cert-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.cq-cert-btn {
+  width: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 14px; text-align: left;
+  border: 1px solid transparent; border-radius: 12px; background: transparent; color: var(--ink);
+}
+.cq-cert-btn .ic { color: var(--xp-ink); }
+.cq-cert-btn:hover { background: var(--surface-2); }
+.cq-cert-btn.is-on { background: var(--surface); border-color: var(--line-strong); }
+.cq-cert-btn .grow { display: flex; flex-direction: column; gap: 2px; }
+.cq-paper {
+  display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding: 40px 32px 28px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  outline: 1px solid color-mix(in srgb, var(--copper) 45%, transparent); outline-offset: -10px; box-shadow: var(--shadow-2);
+}
+.cq-kicker { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--copper-ink, var(--accent)); font-weight: 600; margin-bottom: 8px; }
+.cq-person { font-size: 40px; line-height: 1.05; margin: 4px 0 2px; }
+.cq-course { font-family: var(--f-serif); font-style: italic; font-size: 24px; line-height: 1.2; max-width: 520px; }
+.cq-meta { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin: 20px 0 0; padding-top: 16px; border-top: 1px solid var(--line); width: 100%; }
+.cq-meta dt { font-size: 12px; color: var(--ink-3); }
+.cq-meta dd { margin: 2px 0 0; font-size: 13px; }
+
+/* ---------- Verificação pública ---------- */
+.vf-page { min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; background: var(--bg); }
+.vf-card { width: 100%; max-width: 520px; padding: 32px; }
+.vf-form { display: flex; gap: 8px; margin-top: 16px; }
+.vf-form .input { flex: 1; text-transform: uppercase; }
+.vf-dados { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 12px 0 0; }
+.vf-dados div { display: contents; }
+.vf-dados dt { color: var(--ink-3); font-size: 13px; }
+.vf-dados dd { margin: 0; font-weight: 500; }
+
+@media (max-width: 760px) {
+  .hx-eng { grid-template-columns: 1fr; }
+  .hx-eng > .hx-block:nth-child(n + 2) { border-top: 1px solid var(--line); }
+  .hx-eng > .hx-block:nth-child(even) { border-left: 0; }
+  .cc2-reward { grid-template-columns: 1fr; text-align: center; }
+  .cc2-xp, .cc2-level { justify-content: center; }
+  .cq-cat { grid-template-columns: 1fr; }
+  .cq-certs { grid-template-columns: 1fr; }
+  .cq-person { font-size: 30px; }
+}
+
+/* Hoje em telas largas: usa a largura em vez de uma coluna estreita centralizada (mesmo conteúdo; os 4 blocos seguem em 2x2 para não apertar). */
+
+@media (min-width: 1400px) {
+  .page-hoje .hx-list { display: grid; grid-template-columns: repeat(2, 1fr); }
+}

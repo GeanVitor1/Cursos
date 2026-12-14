@@ -1,0 +1,170 @@
+/* =====================================================================
+   Experiências visuais das aulas (features/visuais). Base comum a todas as cenas:
+   moldura, palco, controles de passos, narração, chips e estados.
+   Cada cena tem seus estilos no próprio componente; aqui só o que repete.
+   ===================================================================== */
+
+.vz-host { display: block; margin-top: 20px; }
+.vz-skel { height: 320px; border-radius: var(--r-panel); }
+
+/* Moldura de uma cena */
+.vz {
+  display: block; position: relative; border: 1px solid var(--line); border-radius: var(--r-panel);
+  background: var(--surface); box-shadow: var(--shadow-1); overflow: hidden;
+}
+.vz-cab {
+  display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--line);
+  font-size: var(--t-13); color: var(--ink-2); min-height: 48px; flex-wrap: wrap;
+}
+.vz-cab-titulo { font-weight: 600; color: var(--ink); }
+.vz-palco { position: relative; padding: 16px; background: var(--surface-2); }
+.vz-palco svg { display: block; width: 100%; height: auto; }
+.vz-rodape { padding: 12px 16px; border-top: 1px solid var(--line); }
+.vz-dica { font-size: var(--t-13); color: var(--ink-3); display: flex; gap: 8px; align-items: center; }
+
+/* Controles de passos (td-vz-passos) */
+.vz-passos { display: block; padding: 10px 12px 12px; border-top: 1px solid var(--line); background: var(--surface); }
+.vz-passos-barra { display: flex; align-items: center; gap: 6px; }
+.vz-bt {
+  display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--ink-2); cursor: pointer; transition: background var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast);
+}
+.vz-bt:hover:not(:disabled) { background: var(--surface-2); color: var(--ink); }
+.vz-bt:disabled { opacity: .4; cursor: default; }
+.vz-bt-play { width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: var(--on-accent); border-color: transparent; }
+.vz-bt-play:hover:not(:disabled) { background: var(--accent-ink); color: var(--on-accent); }
+.vz-pontos { display: flex; gap: 6px; flex: 1; justify-content: center; flex-wrap: wrap; padding: 0 6px; }
+.vz-ponto {
+  width: 10px; height: 10px; border-radius: 50%; border: 0; padding: 0; background: var(--surface-3); cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease), background var(--dur-fast);
+}
+.vz-ponto.feito { background: rgba(var(--accent-rgb), .45); }
+.vz-ponto.on { background: var(--accent); transform: scale(1.35); }
+.vz-bt-voz[aria-pressed="true"] { color: var(--accent); }
+.vz-bt-voz.falando { background: var(--accent-soft); animation: vz-fala 1.2s ease-in-out infinite; }
+@keyframes vz-fala { 50% { box-shadow: 0 0 0 4px rgba(var(--accent-rgb), .18); } }
+.vz-contador { font-size: var(--t-12); color: var(--ink-3); min-width: 34px; text-align: right; }
+.vz-narracao {
+  margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--accent-soft); font-size: var(--t-15, 15px);
+  line-height: 1.55; color: var(--ink); min-height: 48px; animation: vz-surge var(--dur-slow) var(--ease);
+}
+
+/* Segmentado (alternar entre variações de uma cena) */
+.vz-seg { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 3px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line); }
+.vz-seg button {
+  border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: var(--t-13); font-weight: 500;
+  padding: 7px 12px; border-radius: 9px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center;
+}
+.vz-seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-1); }
+.vz-seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* Chips e etiquetas */
+.vz-chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 999px; font-size: var(--t-12);
+  font-weight: 600; background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line);
+}
+.vz-chip.ok { background: var(--ok-soft); color: var(--ok-ink); border-color: transparent; }
+.vz-chip.risco { background: var(--risk-soft); color: var(--risk-ink); border-color: transparent; }
+.vz-chip.aviso { background: var(--warn-soft); color: var(--warn-ink); border-color: transparent; }
+.vz-chip.acento { background: var(--accent-soft); color: var(--accent-ink); border-color: transparent; }
+
+/* Painel de explicação ao lado/abaixo da cena (o que a pessoa acabou de revelar) */
+.vz-explica {
+  margin: 12px 16px 16px; padding: 12px 14px; border-radius: 12px; background: var(--accent-soft); color: var(--ink);
+  font-size: var(--t-14); line-height: 1.5; animation: vz-surge var(--dur-slow) var(--ease);
+}
+.vz-explica strong { color: var(--accent-ink); }
+.vz-explica.ok { background: var(--ok-soft); }
+.vz-explica.risco { background: var(--risk-soft); }
+.vz-explica.aviso { background: var(--warn-soft); }
+
+/* Ponto clicável sobre uma cena (hotspot) */
+.vz-alvo { cursor: pointer; }
+.vz-alvo:focus-visible { outline: none; }
+.vz-alvo:focus-visible .vz-alvo-anel, .vz-alvo:hover .vz-alvo-anel { stroke-width: 3; }
+.vz-pulso { animation: vz-pulso 1.8s var(--ease) infinite; transform-box: fill-box; transform-origin: center; }
+
+/* Destaque do elemento que importa (como o .pl-hot do mockup) */
+.vz-quente { animation: vz-quente 2.2s ease-in-out infinite; }
+
+@keyframes vz-surge { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes vz-pulso { 0% { opacity: .9; transform: scale(.8); } 70% { opacity: 0; transform: scale(1.6); } 100% { opacity: 0; transform: scale(1.6); } }
+@keyframes vz-quente { 0%, 100% { filter: none; } 50% { filter: drop-shadow(0 0 6px rgba(var(--accent-rgb), .75)); } }
+
+/* Player: tela visual ganha largura; alternância de modo */
+.pl-stage:has(.pl-screen[data-visual]) { max-width: 980px; }
+.pl-screen[data-visual] .pl-texto { max-width: 680px; }
+
+/* Cena e "Sua vez" andam juntos: a faixa fica colada em cima da cena, onde a pessoa vai agir. */
+.pl-cena { display: block; margin-top: 20px; }
+.pl-cena > .pl-suavez { margin: 0 0 10px; }
+.pl-cena > .pl-visual { margin-top: 0; }
+
+/* Computador: título em toda a largura; embaixo, texto à esquerda e cena à direita. A cena acompanha a rolagem
+   (sticky), então texto longo não deixa a cena para trás nem cria área vazia ao lado dela. O palco usa a largura
+   da janela (até 1560 px) para não sobrar faixa vazia nas laterais. */
+@media (min-width: 1024px) {
+  .pl-body:has(.pl-screen[data-visual]) { padding: 20px 32px 96px; }
+  .pl-stage:has(.pl-screen[data-visual]) { max-width: 1560px; }
+  .pl-screen[data-visual] {
+    display: grid; grid-template-columns: minmax(340px, 30%) minmax(0, 1fr); column-gap: 32px; align-items: start;
+  }
+  .pl-screen[data-visual] > * { grid-column: 1; min-width: 0; }
+  .pl-screen[data-visual] > .pl-cab { grid-column: 1 / -1; margin-bottom: 16px; }
+  .pl-screen[data-visual] > .pl-cena {
+    grid-column: 2; grid-row: 2 / span 40; margin-top: 0;
+    position: sticky; top: 80px;
+  }
+  .pl-screen[data-visual] > .pl-texto { margin-top: 0; }
+  .pl-screen[data-visual] .pl-title { font-size: 26px; }
+  .pl-screen[data-visual] .pl-texto { max-width: none; font-size: 15.5px; line-height: 1.55; }
+  /* Tabela na coluna de texto quebra a linha em vez de rolar para o lado. */
+  .pl-screen[data-visual] .pl-tabela th, .pl-screen[data-visual] .pl-tabela td { white-space: normal; }
+}
+.pl-modo { display: inline-flex; gap: 2px; padding: 2px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); }
+.pl-modo button {
+  border: 0; background: transparent; color: var(--ink-3); padding: 6px 10px; border-radius: 8px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: var(--t-12); font-weight: 600;
+}
+.pl-modo button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-1); }
+.pl-demo { margin-top: 16px; }
+.pl-demo-bt { display: inline-flex; gap: 8px; align-items: center; }
+.pl-leitura { display: block; }
+
+@media (max-width: 640px) {
+  .vz-palco { padding: 10px; }
+  .vz-cab { padding: 10px 12px; }
+  .vz-explica { margin: 10px 10px 12px; }
+  .pl-modo button span { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vz *, .vz-narracao, .vz-explica { animation: none !important; transition: none !important; }
+}
+
+/* "Sua vez": até a pessoa tocar na cena, uma faixa diz o que fazer e os botões de ação pulsam (regra: ação do
+   usuário sempre sinalizada na tela; ver conteudo/CLAUDE.md). */
+.vz-suavez {
+  display: flex; align-items: center; gap: 10px; margin: 0 0 10px; padding: 10px 14px; border-radius: var(--r-comp);
+  background: color-mix(in srgb, var(--accent, #2f55e4) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent, #2f55e4) 40%, transparent);
+  color: var(--ink); font-size: 15px; line-height: 1.4; animation: vz-surge 300ms var(--ease, ease) both;
+}
+.vz-suavez b { color: var(--accent-ink, var(--accent, #2f55e4)); }
+.vz-suavez-ic { position: relative; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--accent, #2f55e4); }
+.vz-suavez-ic::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: var(--accent, #2f55e4); animation: vz-pulso 1.6s ease-out infinite; }
+.vz-aguarda :is(.btn-primary, .pc-acao, .vz-bt-play, [data-acao]):not(:disabled) { animation: vz-chama 1.6s ease-in-out infinite; }
+@keyframes vz-chama {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent, #2f55e4) 55%, transparent); }
+  50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--accent, #2f55e4) 0%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vz-aguarda :is(.btn-primary, .pc-acao, .vz-bt-play, [data-acao]):not(:disabled) { animation: none; outline: 2px solid var(--accent, #2f55e4); outline-offset: 2px; }
+  .vz-suavez-ic::after { animation: none; }
+}
+.pl-suavez { margin-top: 14px; }
+
+/* Linha acima da cena: faixa "Sua vez" e o botão "Como fazer" do tutorial guiado (regra: toda cena tem tutorial). */
+.vz-topo { display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+.vz-topo:empty { display: none; }
+.vz-topo .vz-suavez { flex: 1 1 260px; }
+.vz-topo .vz-guia { margin: 0 0 10px auto; }

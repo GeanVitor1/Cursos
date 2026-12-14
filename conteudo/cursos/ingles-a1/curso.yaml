@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schemas/curso.schema.json
+id: ingles-a1
+titulo: "Inglês · Nível 1: A1 Iniciante"
+descricao: Para quem está começando do zero. Você acompanha o Lucas nos primeiros dias de intercâmbio em Londres e aprende a se apresentar, falar números, família, rotina, horas e dias, pedir comida, fazer compras, pedir direções e fazer perguntas, ouvindo cada palavra em inglês.
+versao: "1.0"
+publico: ambos
+competencias:
+  - ingles
+duracaoMinutos: 330
+xp: 400
+aoPublicarNovaVersao: manter
+modulos:
+  - arquivo: 01-apresentacoes.md
+    titulo: "Apresentações: dizendo quem você é"
+  - arquivo: 02-numeros.md
+    titulo: Números, idade e telefone
+  - arquivo: 03-familia.md
+    titulo: Família e pessoas
+  - arquivo: 04-rotina.md
+    titulo: "Rotina: o dia a dia"
+  - arquivo: 05-horas-e-dias.md
+    titulo: Horas e dias da semana
+  - arquivo: 06-comida.md
+    titulo: "Comida: pedindo no café"
+  - arquivo: 07-compras.md
+    titulo: "Compras: preços e pagamento"
+  - arquivo: 08-lugares.md
+    titulo: Lugares, direções e transporte
+  - arquivo: 09-perguntas.md
+    titulo: Perguntas e conversa

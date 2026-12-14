@@ -1,0 +1,52 @@
+<div class="shell" [class.is-collapsed]="recolhido()">
+  <aside class="sidebar" aria-label="Navegação principal">
+    <a class="brand" [routerLink]="inicio" aria-label="Cursos, início"><td-logo [tamanho]="16" [comNome]="true" /></a>
+    <div class="nav-group-label">Meu espaço</div>
+    <nav class="nav">
+      @for (item of menu; track item.id) {
+        <a class="nav-item" [routerLink]="item.rota" routerLinkActive="is-active" ariaCurrentWhenActive="page"
+          [attr.data-nav]="item.id" [attr.title]="recolhido() ? item.rotulo : null">
+          <td-icone [nome]="item.icone" /><span class="nav-label">{{ item.rotulo }}</span>
+        </a>
+      }
+    </nav>
+    <div class="sidebar-foot">
+      <button type="button" class="nav-item" (click)="alternarRecolhido()" [attr.aria-label]="recolhido() ? 'Expandir menu' : 'Recolher menu'">
+        <td-icone nome="panel-left" /><span class="nav-label">{{ recolhido() ? 'Expandir' : 'Recolher' }}</span>
+      </button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <a class="show-sm logo-sm" [routerLink]="inicio" aria-label="Início"><td-logo /></a>
+      <span class="grow"></span>
+      <button type="button" class="cmdk-trigger" (click)="abrirPaleta()" [attr.aria-label]="'Buscar ou ir para (' + (mac ? '⌘' : 'Ctrl') + ' K)'"
+        data-acao="paleta">
+        <td-icone nome="search" [tamanho]="16" /><span class="cmdk-text">Buscar ou ir para…</span><span class="kbd">{{ mac ? '⌘' : 'Ctrl' }} K</span>
+      </button>
+      <button type="button" class="btn btn-ghost btn-icon" (click)="tema.alternar()" title="Alternar tema"
+        aria-label="Alternar tema claro e escuro">
+        <td-icone [nome]="tema.tema() === 'dark' ? 'sun' : 'moon'" />
+      </button>
+      <a class="persona-btn" routerLink="/perfil" [attr.aria-label]="'Perfil de ' + nome()" data-acao="conta">
+        <td-avatar [nome]="nome()" />
+        <span class="pb-text"><span class="pb-k">Estudante</span><span class="pb-n">{{ sessao.primeiroNome() }}</span></span>
+      </a>
+    </header>
+    <main id="view" class="view" tabindex="-1">
+      <router-outlet />
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Navegação">
+    @for (item of menuCelular; track item.id) {
+      <a [routerLink]="item.rota" routerLinkActive="is-active" ariaCurrentWhenActive="page" [attr.data-nav]="item.id">
+        <td-icone [nome]="item.icone" [tamanho]="22" /><span>{{ item.celular }}</span>
+      </a>
+    }
+  </nav>
+  @if (paleta()) {
+    <td-paleta (fechar)="fecharPaleta()" (recolherMenu)="alternarRecolhido()" />
+  }
+</div>

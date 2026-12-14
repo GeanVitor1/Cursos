@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["node_modules/@angular/cli/bin/ng.js", "serve", "--port", "4300", "--hmr=false"],
+      "cwd": "web",
+      "port": 4300,
+      "url": "http://localhost:4300"
+    }
+  ]
+}

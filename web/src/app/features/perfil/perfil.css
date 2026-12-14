@@ -1,0 +1,16 @@
+.aviso { margin: 12px 0 0; padding: 10px 14px; border-radius: var(--r-comp); background: var(--accent-soft); color: var(--accent-ink); font-size: 14px; }
+.sessao td-icone { color: var(--ink-2); }
+.skel-line { height: 44px; border-radius: var(--r-comp); }
+
+/* Preferências de e-mail por tipo (Fase 7) */
+.prefs-tipos { list-style: none; margin: 12px 0 0; padding: 0 0 0 16px; border-left: 2px solid var(--line); display: grid; gap: 14px; }
+.prefs-tipos.is-off { opacity: .55; }
+/* Com o e-mail desligado, os tipos não valem: o interruptor fica cinza mesmo marcado, para não parecer ligado. */
+.prefs-tipos.is-off .switch[aria-checked="true"] { background: var(--line-strong); }
+.sem-setor td-icone { color: var(--ink-3); }
+
+.uso-txt { max-width: 64ch; line-height: 1.55; }
+.uso-fatos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 16px 0 0; }
+.uso-fatos dt { font-size: 12.5px; font-weight: 600; color: var(--ink-3); }
+.uso-fatos dd { margin: 4px 0 0; font-size: 14px; color: var(--ink-2); }
+.prefs-tipos { gap: 18px; margin-top: 18px; }

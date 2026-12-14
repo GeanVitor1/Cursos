@@ -5,13 +5,13 @@ desktop.ini
 
 # Editores
 .idea/
+.vs/
 *.swp
 
-# Dependências
-node_modules/
-.gstack/
-test-results/
-playwright-report/
+# .NET (tools/conteudo)
+bin/
+obj/
 
-# vídeos das músicas: só locais (direitos autorais e tamanho)
-assets/videos/
+# Ferramentas locais
+.gstack/
+TestResults/

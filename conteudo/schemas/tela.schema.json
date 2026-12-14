@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://treinamentos.daten.com.br/schemas/tela.schema.json",
+  "title": "Cabeçalho de tela",
+  "description": "O bloco entre linhas --- no início de cada tela dos arquivos modulos/*.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tipo", "titulo"],
+  "properties": {
+    "tipo": { "enum": ["texto", "video", "imagem", "documento", "questao", "simulacao"] },
+    "titulo": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "url": { "type": "string", "pattern": "^https://", "description": "Vídeo: link do YouTube ou do Vimeo." },
+    "minimoAssistido": { "type": "integer", "minimum": 1, "maximum": 100, "description": "Vídeo: % mínima assistida para avançar." },
+    "arquivo": { "type": "string", "pattern": "^(midia|simulacoes)/", "description": "Imagem ou documento (PDF) da pasta midia/, ou o JSON da simulação em simulacoes/." },
+    "alt": { "type": "string", "description": "Imagem: descrição para leitor de tela (obrigatória)." },
+    "legenda": { "type": "string" },
+    "alternativas": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["texto"],
+        "properties": {
+          "texto": { "type": "string", "minLength": 1, "maxLength": 500 },
+          "correta": { "type": "boolean", "default": false },
+          "explicacao": { "type": "string", "maxLength": 1000, "description": "Aparece depois que a pessoa responde." }
+        }
+      }
+    }
+  },
+  "allOf": [
+    { "if": { "properties": { "tipo": { "const": "video" } } }, "then": { "required": ["url"] } },
+    { "if": { "properties": { "tipo": { "const": "imagem" } } }, "then": { "required": ["arquivo", "alt"] } },
+    { "if": { "properties": { "tipo": { "const": "documento" } } }, "then": { "required": ["arquivo"] } },
+    { "if": { "properties": { "tipo": { "const": "simulacao" } } }, "then": { "required": ["arquivo"] } },
+    { "if": { "properties": { "tipo": { "const": "questao" } } }, "then": { "required": ["alternativas"] } }
+  ]
+}

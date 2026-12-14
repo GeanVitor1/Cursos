@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://treinamentos.daten.com.br/schemas/avaliacao.schema.json",
+  "title": "Prova do curso",
+  "description": "conteudo/cursos/<id>/avaliacao.yaml (opcional). Com prova, o curso só conclui com a aprovação.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["notaMinima", "topicos", "questoes"],
+  "properties": {
+    "titulo": { "type": "string", "maxLength": 200, "default": "Prova" },
+    "notaMinima": { "type": "integer", "minimum": 1, "maximum": 100, "description": "Porcentagem de acertos para aprovar." },
+    "questoesPorTentativa": { "type": "integer", "minimum": 1, "description": "Quantas questões cada tentativa sorteia do banco (padrão: todas). Recomendado: banco com o dobro." },
+    "embaralharQuestoes": { "type": "boolean", "default": true },
+    "embaralharAlternativas": { "type": "boolean", "default": true },
+    "topicos": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Quem erra vê os tópicos a revisar, com link para o módulo.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "titulo", "modulo"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "titulo": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "modulo": { "type": "string", "pattern": "^[^/\\\\]+\\.md$", "description": "Arquivo do módulo listado em curso.yaml." }
+        }
+      }
+    },
+    "questoes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "topico", "enunciado", "alternativas"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Estável: alimenta o Raio-X. Não reutilize para outra pergunta." },
+          "topico": { "type": "string" },
+          "enunciado": { "type": "string", "minLength": 1, "description": "Markdown sem HTML." },
+          "alternativas": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 6,
+            "description": "Exatamente uma com correta: true. Sem explicacao: a prova não revela o gabarito.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["texto"],
+              "properties": {
+                "texto": { "type": "string", "minLength": 1 },
+                "correta": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

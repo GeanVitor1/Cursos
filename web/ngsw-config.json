@@ -1,0 +1,60 @@
+{
+  "$schema": "./node_modules/@angular/service-worker/config/schema.json",
+  "index": "/index.html",
+  "navigationRequestStrategy": "freshness",
+  "navigationUrls": [
+    "/**",
+    "!/**/*.*",
+    "!/**/*__*",
+    "!/**/*__*/**",
+    "!/api/**",
+    "!/bff/**"
+  ],
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "resources": {
+        "files": [
+          "/favicon.svg",
+          "/manifest.webmanifest",
+          "/*.css",
+          "/*.js",
+          "!/ngsw-worker.js",
+          "!/worker-basic.min.js",
+          "!/safety-worker.js"
+        ]
+      }
+    },
+    {
+      "name": "estaticos",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "resources": {
+        "files": [
+          "/icones/**",
+          "/media/**",
+          "/narracao/**",
+          "/conteudo/midia/**",
+          "/**/*.(woff|woff2)"
+        ]
+      }
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "conteudo",
+      "urls": [
+        "/conteudo/*.json",
+        "/conteudo/cursos/*.json"
+      ],
+      "cacheConfig": {
+        "strategy": "freshness",
+        "maxSize": 200,
+        "maxAge": "30d",
+        "timeout": "4s"
+      }
+    }
+  ]
+}

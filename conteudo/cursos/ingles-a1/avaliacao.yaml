@@ -1,0 +1,367 @@
+# yaml-language-server: $schema=../../schemas/avaliacao.schema.json
+notaMinima: 70
+questoesPorTentativa: 18
+embaralharQuestoes: true
+embaralharAlternativas: true
+topicos:
+  - id: apresentacoes
+    titulo: Cumprimentos e apresentações
+    modulo: 01-apresentacoes.md
+  - id: numeros
+    titulo: Números, idade e telefone
+    modulo: 02-numeros.md
+  - id: familia
+    titulo: Família e pessoas
+    modulo: 03-familia.md
+  - id: rotina
+    titulo: Rotina e o -s de he e she
+    modulo: 04-rotina.md
+  - id: horas
+    titulo: Horas e dias da semana
+    modulo: 05-horas-e-dias.md
+  - id: comida
+    titulo: Pedindo comida
+    modulo: 06-comida.md
+  - id: compras
+    titulo: Compras e preços
+    modulo: 07-compras.md
+  - id: lugares
+    titulo: Lugares, direções e transporte
+    modulo: 08-lugares.md
+  - id: perguntas
+    titulo: Perguntas com do e does
+    modulo: 09-perguntas.md
+questoes:
+  - id: cumprimento-tarde
+    topico: apresentacoes
+    enunciado: São **4 da tarde** e você entra numa reunião. Qual cumprimento combina com o horário?
+    alternativas:
+      - texto: Good afternoon!
+        correta: true
+      - texto: Good morning!
+      - texto: Good night!
+      - texto: Good evening!
+  - id: sair-a-noite
+    topico: apresentacoes
+    enunciado: São **10 da noite** e você está **indo embora** de uma festa. O que você diz?
+    alternativas:
+      - texto: Good night!
+        correta: true
+      - texto: Good evening!
+      - texto: Good afternoon!
+      - texto: Nice to meet you!
+  - id: resposta-nice
+    topico: apresentacoes
+    enunciado: "Uma pessoa que você acabou de conhecer diz: **Nice to meet you.** Qual é a resposta natural?"
+    alternativas:
+      - texto: Nice to meet you too.
+        correta: true
+      - texto: My name is too.
+      - texto: Good night.
+      - texto: How are you too?
+  - id: dizer-nome
+    topico: apresentacoes
+    enunciado: Qual frase diz **"Meu nome é Ana"**?
+    alternativas:
+      - texto: My name is Ana.
+        correta: true
+      - texto: Your name is Ana.
+      - texto: I am the Ana.
+      - texto: Name my is Ana.
+  - id: how-are-you
+    topico: apresentacoes
+    enunciado: "Alguém pergunta: **How are you?** Qual é a melhor resposta?"
+    alternativas:
+      - texto: I'm fine, thanks. And you?
+        correta: true
+      - texto: My name is Lucas.
+      - texto: I'm twenty years.
+      - texto: Nice to meet you too.
+  - id: perguntar-nome
+    topico: apresentacoes
+    enunciado: Como você pergunta o nome de alguém?
+    alternativas:
+      - texto: What's your name?
+        correta: true
+      - texto: What's my name?
+      - texto: How old are you?
+      - texto: Who is your name?
+  - id: teen-ou-ty
+    topico: numeros
+    enunciado: Qual é o número **forty**?
+    alternativas:
+      - texto: "40"
+        correta: true
+      - texto: "14"
+      - texto: "4"
+      - texto: "50"
+  - id: trinta-e-cinco
+    topico: numeros
+    enunciado: Como se diz **35** em inglês?
+    alternativas:
+      - texto: thirty-five
+        correta: true
+      - texto: thirteen-five
+      - texto: three-five
+      - texto: thirty and five
+  - id: idade-certa
+    topico: numeros
+    enunciado: Qual frase diz corretamente **"Eu tenho 25 anos"**?
+    alternativas:
+      - texto: I'm twenty-five years old.
+        correta: true
+      - texto: I have twenty-five years.
+      - texto: I have twenty-five years old.
+      - texto: My twenty-five years.
+  - id: perguntar-idade
+    topico: numeros
+    enunciado: Como você pergunta a idade de alguém?
+    alternativas:
+      - texto: How old are you?
+        correta: true
+      - texto: How are you?
+      - texto: What's your old?
+      - texto: How many years you have?
+  - id: zero-telefone
+    topico: numeros
+    enunciado: Ao ditar um telefone em inglês, o número **0** costuma ser dito como...
+    alternativas:
+      - texto: oh
+        correta: true
+      - texto: double
+      - texto: one
+      - texto: ten
+  - id: double-telefone
+    topico: numeros
+    enunciado: Ao ditar um telefone, como se diz **77**?
+    alternativas:
+      - texto: double seven
+        correta: true
+      - texto: seventy-seven
+      - texto: seven double
+      - texto: two seven
+  - id: idade-dela
+    topico: numeros
+    enunciado: Como se diz **"Ela tem trinta anos"**?
+    alternativas:
+      - texto: She is thirty.
+        correta: true
+      - texto: She has thirty.
+      - texto: Her is thirty.
+      - texto: She is thirteen.
+  - id: apresentar-pessoa
+    topico: familia
+    enunciado: Você mostra a foto do seu irmão. Qual frase usa?
+    alternativas:
+      - texto: This is my brother.
+        correta: true
+      - texto: This is my sister.
+      - texto: This is the my brother.
+      - texto: Who is my brother?
+  - id: nome-dele
+    topico: familia
+    enunciado: "Complete: **This is my father. ___ name is Carlos.**"
+    alternativas:
+      - texto: His
+        correta: true
+      - texto: Her
+      - texto: My
+      - texto: Your
+  - id: nome-dela
+    topico: familia
+    enunciado: "Complete: **This is my sister. ___ name is Bia.**"
+    alternativas:
+      - texto: Her
+        correta: true
+      - texto: His
+      - texto: He
+      - texto: She
+  - id: parents
+    topico: familia
+    enunciado: O que quer dizer **parents**?
+    alternativas:
+      - texto: O pai e a mãe
+        correta: true
+      - texto: Todos os parentes
+      - texto: Os avós
+      - texto: Os irmãos
+  - id: quem-e
+    topico: familia
+    enunciado: "Alguém aponta uma foto e pergunta **Who is this?** A pessoa da foto é a sua mãe. Qual é a resposta?"
+    alternativas:
+      - texto: She is my mother.
+        correta: true
+      - texto: He is my mother.
+      - texto: She is my father.
+      - texto: This is my family.
+  - id: ter-irmaos
+    topico: familia
+    enunciado: Qual frase diz **"O Jake tem dois irmãos"**?
+    alternativas:
+      - texto: Jake has two brothers.
+        correta: true
+      - texto: Jake have two brother.
+      - texto: Jake is two brothers.
+      - texto: Jake has two brother.
+  - id: rotina-emma-works
+    topico: rotina
+    enunciado: Qual frase conta, do jeito certo, onde a **Emma** trabalha?
+    alternativas:
+      - texto: Emma works at the reception.
+        correta: true
+      - texto: Emma work at the reception.
+      - texto: Emma is work at the reception.
+      - texto: Emma working at the reception.
+  - id: rotina-acordar
+    topico: rotina
+    enunciado: Como se diz **"Eu acordo às sete"**?
+    alternativas:
+      - texto: I wake up at seven.
+        correta: true
+      - texto: I wake up in seven.
+      - texto: I wakes up at seven.
+      - texto: I am wake up at seven.
+  - id: rotina-jantar
+    topico: rotina
+    enunciado: O que quer dizer **have dinner**?
+    alternativas:
+      - texto: Jantar.
+        correta: true
+      - texto: Almoçar.
+      - texto: Tomar café da manhã.
+      - texto: Ir dormir.
+  - id: horas-quarter-to
+    topico: horas
+    enunciado: "Alguém diz: **It's a quarter to ten.** Que horas são?"
+    alternativas:
+      - texto: "9:45"
+        correta: true
+      - texto: "10:15"
+      - texto: "10:45"
+      - texto: "9:15"
+  - id: horas-half-past
+    topico: horas
+    enunciado: O relógio mostra **6:30**. Qual resposta está certa?
+    alternativas:
+      - texto: It's half past six.
+        correta: true
+      - texto: It's half to six.
+      - texto: It's six o'clock.
+      - texto: It's a quarter past six.
+  - id: horas-on-friday
+    topico: horas
+    enunciado: "Complete: **See you ___ Friday!**"
+    alternativas:
+      - texto: "on"
+        correta: true
+      - texto: "in"
+      - texto: "at"
+      - texto: "to"
+  - id: comida-pedido
+    topico: comida
+    enunciado: No balcão do café, qual é o jeito **educado** de pedir um chá?
+    alternativas:
+      - texto: I'd like a tea, please.
+        correta: true
+      - texto: I like a tea, please.
+      - texto: I have a tea, please.
+      - texto: Tea is I want.
+  - id: comida-an
+    topico: comida
+    enunciado: "Complete: **Can I have ___ orange juice?**"
+    alternativas:
+      - texto: an
+        correta: true
+      - texto: a
+      - texto: the a
+      - texto: one an
+  - id: comida-conta
+    topico: comida
+    enunciado: No fim do almoço, como você pede a **conta**?
+    alternativas:
+      - texto: Can we have the bill, please?
+        correta: true
+      - texto: Can we have the menu, please?
+      - texto: How much is the bill?
+      - texto: I'd like a bill.
+  - id: compras-these
+    topico: compras
+    enunciado: Você aponta um par de **sapatos**. Qual pergunta está certa?
+    alternativas:
+      - texto: How much are these shoes?
+        correta: true
+      - texto: How much is these shoes?
+      - texto: How much are this shoes?
+      - texto: How many is these shoes?
+  - id: compras-preco
+    topico: compras
+    enunciado: "A vendedora diz: **It's thirteen pounds fifty.** Qual é o preço?"
+    alternativas:
+      - texto: "£13.50"
+        correta: true
+      - texto: "£30.50"
+      - texto: "£50.13"
+      - texto: "£13.15"
+  - id: compras-cash-card
+    topico: compras
+    enunciado: "A atendente pergunta **Cash or card?** e você quer pagar com cartão. O que você responde?"
+    alternativas:
+      - texto: Card, please.
+        correta: true
+      - texto: Yes, please.
+      - texto: Cash, please.
+      - texto: No, thanks.
+  - id: lugares-where
+    topico: lugares
+    enunciado: Como se pergunta **"Onde fica a farmácia?"**
+    alternativas:
+      - texto: Where is the pharmacy?
+        correta: true
+      - texto: Where the pharmacy is?
+      - texto: What is the pharmacy?
+      - texto: When is the pharmacy?
+  - id: lugares-next-to
+    topico: lugares
+    enunciado: Como se diz **"Fica ao lado do banco"**?
+    alternativas:
+      - texto: It's next to the bank.
+        correta: true
+      - texto: It's next of the bank.
+      - texto: It's opposite the bank.
+      - texto: It's in the bank.
+  - id: lugares-transporte
+    topico: lugares
+    enunciado: Qual frase diz **"Eu vou de metrô"** em Londres?
+    alternativas:
+      - texto: I go by tube.
+        correta: true
+      - texto: I go in tube.
+      - texto: I go by the tube.
+      - texto: I go on tube.
+  - id: perguntas-resposta-curta
+    topico: perguntas
+    enunciado: "Alguém pergunta **Do you like coffee?** e você gosta. Qual é a resposta curta natural?"
+    alternativas:
+      - texto: Yes, I do.
+        correta: true
+      - texto: Yes, I like.
+      - texto: Yes, I am.
+      - texto: Yes, I does.
+  - id: perguntas-doesnt
+    topico: perguntas
+    enunciado: Qual frase está **certa**?
+    alternativas:
+      - texto: Jake doesn't drink tea.
+        correta: true
+      - texto: Jake doesn't drinks tea.
+      - texto: Jake don't drink tea.
+      - texto: Jake not drink tea.
+  - id: perguntas-palavra
+    topico: perguntas
+    enunciado: "Complete a pergunta cuja resposta é **I live in London**: **___ do you live?**"
+    alternativas:
+      - texto: Where
+        correta: true
+      - texto: What
+      - texto: When
+      - texto: Who
