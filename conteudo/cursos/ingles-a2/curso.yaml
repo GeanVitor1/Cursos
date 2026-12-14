@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schemas/curso.schema.json
+id: ingles-a2
+titulo: "Inglês · Nível 2: A2 Básico"
+descricao: Para quem já concluiu o A1 e quer contar o que aconteceu e o que vai acontecer. No segundo mês do intercâmbio, o Lucas conta o fim de semana, faz planos, viaja para Edimburgo, fala das experiências dele, descreve pessoas e lugares e resolve uma gripe pelo telefone.
+versao: "1.0"
+publico: ambos
+competencias:
+  - ingles
+duracaoMinutos: 240
+xp: 400
+aoPublicarNovaVersao: manter
+modulos:
+  - arquivo: 01-passado-was-were.md
+    titulo: "O fim de semana: was, were e o -ed"
+  - arquivo: 02-passado-irregular.md
+    titulo: "Verbos irregulares e did"
+  - arquivo: 03-planos.md
+    titulo: "Planos: going to e will"
+  - arquivo: 04-viagem.md
+    titulo: "Viagem: aeroporto e hotel"
+  - arquivo: 05-experiencias.md
+    titulo: "Experiências: have you ever...?"
+  - arquivo: 06-descrever.md
+    titulo: Descrevendo e comparando
+  - arquivo: 07-saude-telefone.md
+    titulo: Saúde, telefone e mensagens

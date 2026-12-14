@@ -1,0 +1,298 @@
+# yaml-language-server: $schema=../../schemas/avaliacao.schema.json
+notaMinima: 70
+questoesPorTentativa: 16
+embaralharQuestoes: true
+embaralharAlternativas: true
+topicos:
+  - id: was-were
+    titulo: was, were e o -ed
+    modulo: 01-passado-was-were.md
+  - id: irregulares
+    titulo: Verbos irregulares e did
+    modulo: 02-passado-irregular.md
+  - id: planos
+    titulo: going to e will
+    modulo: 03-planos.md
+  - id: viagem
+    titulo: Aeroporto e hotel
+    modulo: 04-viagem.md
+  - id: experiencias
+    titulo: Experiências com have
+    modulo: 05-experiencias.md
+  - id: descrever
+    titulo: Descrever e comparar
+    modulo: 06-descrever.md
+  - id: saude
+    titulo: Saúde e telefone
+    modulo: 07-saude-telefone.md
+questoes:
+  - id: was-weekend
+    topico: was-were
+    enunciado: "Complete a resposta para **How was your weekend?**: It ___ great!"
+    alternativas:
+      - texto: was
+        correta: true
+      - texto: were
+      - texto: is
+      - texto: did
+  - id: were-we
+    topico: was-were
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: We were very tired on Sunday.
+        correta: true
+      - texto: We was very tired on Sunday.
+      - texto: We are very tired last Sunday.
+      - texto: We did tired on Sunday.
+  - id: ed-yesterday
+    topico: was-were
+    enunciado: Como se diz **"Ontem eu caminhei na praia"**?
+    alternativas:
+      - texto: Yesterday I walked on the beach.
+        correta: true
+      - texto: Yesterday I walk on the beach.
+      - texto: Yesterday I am walked on the beach.
+      - texto: Yesterday I walks on the beach.
+  - id: ago
+    topico: was-were
+    enunciado: Como se diz **"dois dias atrás"**?
+    alternativas:
+      - texto: two days ago
+        correta: true
+      - texto: ago two days
+      - texto: last two days
+      - texto: two days last
+  - id: went
+    topico: irregulares
+    enunciado: Qual é o passado de **go**?
+    alternativas:
+      - texto: went
+        correta: true
+      - texto: goed
+      - texto: gone
+      - texto: goes
+  - id: didnt-go
+    topico: irregulares
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I didn't go to the beach.
+        correta: true
+      - texto: I didn't went to the beach.
+      - texto: I don't went to the beach.
+      - texto: I not went to the beach.
+  - id: did-resposta
+    topico: irregulares
+    enunciado: "Alguém pergunta **Did you see the pier?** e você viu. Qual é a resposta curta?"
+    alternativas:
+      - texto: Yes, I did.
+        correta: true
+      - texto: Yes, I saw.
+      - texto: Yes, I do.
+      - texto: Yes, I was.
+  - id: bought
+    topico: irregulares
+    enunciado: Como se diz **"Eu comprei um livro"**?
+    alternativas:
+      - texto: I bought a book.
+        correta: true
+      - texto: I buyed a book.
+      - texto: I buy a book yesterday.
+      - texto: I boughted a book.
+  - id: going-to-plano
+    topico: planos
+    enunciado: O Lucas já decidiu e reservou a viagem. Qual frase conta esse plano?
+    alternativas:
+      - texto: I'm going to visit Edinburgh next month.
+        correta: true
+      - texto: I visited Edinburgh next month.
+      - texto: I'm going visit Edinburgh next month.
+      - texto: I going to visit Edinburgh next month.
+  - id: will-decisao
+    topico: planos
+    enunciado: A Emma derruba os papéis no chão. O Lucas decide ajudar na hora. O que ele diz?
+    alternativas:
+      - texto: I'll help you.
+        correta: true
+      - texto: I helped you.
+      - texto: I'm going to help you yesterday.
+      - texto: I help you tomorrow.
+  - id: wont
+    topico: planos
+    enunciado: Como se diz **"Eu não vou me atrasar"**?
+    alternativas:
+      - texto: I won't be late.
+        correta: true
+      - texto: I willn't be late.
+      - texto: I don't will be late.
+      - texto: I not will be late.
+  - id: going-to-pergunta
+    topico: planos
+    enunciado: Qual pergunta está certa?
+    alternativas:
+      - texto: What are you going to do?
+        correta: true
+      - texto: What you are going to do?
+      - texto: What are you going do?
+      - texto: What do you going to do?
+  - id: delayed
+    topico: viagem
+    enunciado: "No painel do aeroporto aparece **Delayed** ao lado do seu voo. O que isso quer dizer?"
+    alternativas:
+      - texto: O voo está atrasado.
+        correta: true
+      - texto: O voo foi cancelado.
+      - texto: O voo está embarcando.
+      - texto: O voo foi apagado do sistema.
+  - id: reservation
+    topico: viagem
+    enunciado: O que você diz ao chegar na recepção de um hotel onde já reservou?
+    alternativas:
+      - texto: I have a reservation.
+        correta: true
+      - texto: I have a reserve.
+      - texto: I am a reservation.
+      - texto: I reserve a room yesterday.
+  - id: gate
+    topico: viagem
+    enunciado: O que é o **gate** no aeroporto?
+    alternativas:
+      - texto: O portão de embarque.
+        correta: true
+      - texto: O balcão de check-in.
+      - texto: A esteira das malas.
+      - texto: O controle de passaporte.
+  - id: could-you
+    topico: viagem
+    enunciado: Você quer que a recepção **chame um táxi** para você. Qual pedido está certo?
+    alternativas:
+      - texto: Could you call a taxi, please?
+        correta: true
+      - texto: Could I call a taxi, please?
+      - texto: Could you to call a taxi, please?
+      - texto: You could call a taxi?
+  - id: ever-pergunta
+    topico: experiencias
+    enunciado: Como se pergunta **"Você já esteve na Escócia?"**
+    alternativas:
+      - texto: Have you ever been to Scotland?
+        correta: true
+      - texto: Did you ever been to Scotland?
+      - texto: Have you ever went to Scotland?
+      - texto: Are you ever been to Scotland?
+  - id: never
+    topico: experiencias
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I have never eaten haggis.
+        correta: true
+      - texto: I have never ate haggis.
+      - texto: I haven't never eaten haggis.
+      - texto: I never have eaten haggis.
+  - id: passado-com-data
+    topico: experiencias
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I visited the castle yesterday.
+        correta: true
+      - texto: I have visited the castle yesterday.
+      - texto: I have visit the castle yesterday.
+      - texto: I visit the castle yesterday.
+  - id: has-seen
+    topico: experiencias
+    enunciado: "Complete: **Jake ___ seen the castle.**"
+    alternativas:
+      - texto: has
+        correta: true
+      - texto: have
+      - texto: is
+      - texto: did
+  - id: has-hair
+    topico: descrever
+    enunciado: Como se diz **"Ela tem cabelo comprido"**?
+    alternativas:
+      - texto: She has long hair.
+        correta: true
+      - texto: She is long hair.
+      - texto: She has hair long.
+      - texto: She have long hair.
+  - id: like-personalidade
+    topico: descrever
+    enunciado: "Alguém pergunta **What is she like?** O que a pessoa quer saber?"
+    alternativas:
+      - texto: Como ela é, o jeito dela.
+        correta: true
+      - texto: Do que ela gosta.
+      - texto: Como ela é fisicamente.
+      - texto: Onde ela mora.
+  - id: bigger
+    topico: descrever
+    enunciado: Como se diz **"Londres é maior que Edimburgo"**?
+    alternativas:
+      - texto: London is bigger than Edinburgh.
+        correta: true
+      - texto: London is more big than Edinburgh.
+      - texto: London is bigger that Edinburgh.
+      - texto: London is more bigger than Edinburgh.
+  - id: best
+    topico: descrever
+    enunciado: "Complete: **This is the ___ café in Edinburgh.** (o melhor)"
+    alternativas:
+      - texto: best
+        correta: true
+      - texto: goodest
+      - texto: better
+      - texto: most good
+  - id: more-expensive
+    topico: descrever
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: London is more expensive than Edinburgh.
+        correta: true
+      - texto: London is expensiver than Edinburgh.
+      - texto: London is most expensive than Edinburgh.
+      - texto: London is more expensive that Edinburgh.
+  - id: headache
+    topico: saude
+    enunciado: Como se diz **"Estou com dor de cabeça"**?
+    alternativas:
+      - texto: I have a headache.
+        correta: true
+      - texto: I am with a headache.
+      - texto: I am a headache.
+      - texto: I feel a headache me.
+  - id: should
+    topico: saude
+    enunciado: Qual conselho está certo?
+    alternativas:
+      - texto: You should rest.
+        correta: true
+      - texto: You should to rest.
+      - texto: You should resting.
+      - texto: You shoulds rest.
+  - id: telefone
+    topico: saude
+    enunciado: Você liga para um colega. Como diz **quem está falando**?
+    alternativas:
+      - texto: Hi, it's Lucas.
+        correta: true
+      - texto: Hi, I am Lucas.
+      - texto: Hi, here is Lucas.
+      - texto: Hi, is me Lucas.
+  - id: cant
+    topico: saude
+    enunciado: Como se diz **"Eu não posso ir hoje"**?
+    alternativas:
+      - texto: I can't come today.
+        correta: true
+      - texto: I don't can come today.
+      - texto: I not can come today.
+      - texto: I can't to come today.
+  - id: sore-throat
+    topico: saude
+    enunciado: O que quer dizer **sore throat**?
+    alternativas:
+      - texto: Dor de garganta.
+        correta: true
+      - texto: Dor de cabeça.
+      - texto: Tosse.
+      - texto: Febre.
