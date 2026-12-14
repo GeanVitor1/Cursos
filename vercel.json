@@ -4,5 +4,22 @@
   "installCommand": "npm ci --prefix web --no-audit --no-fund",
   "buildCommand": "npm run build --prefix web",
   "outputDirectory": "web/dist/browser",
-  "rewrites": [{ "source": "/((?!.*\\.).*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/((?!.*\\.).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/app",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/app/:caminho*",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }
