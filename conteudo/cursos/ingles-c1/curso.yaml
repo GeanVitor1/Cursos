@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schemas/curso.schema.json
+id: ingles-c1
+titulo: "Inglês · Nível 5: C1 Avançado"
+descricao: Para quem já concluiu o B2 e quer soar natural, diplomático e convincente. Um ano depois, o Lucas lidera um projeto na Tidewell, escreve propostas e relatórios, conduz reuniões, debate com a diretoria e com clientes e tem conversas mais profundas com os amigos.
+versao: "1.0"
+publico: ambos
+competencias:
+  - ingles
+duracaoMinutos: 240
+xp: 500
+aoPublicarNovaVersao: manter
+modulos:
+  - arquivo: 01-expressoes-idiomaticas.md
+    titulo: "Idioms e nuance: quando cabem e quando soam forçados"
+  - arquivo: 02-suavizar.md
+    titulo: "Suavizar e soar diplomático"
+  - arquivo: 03-argumentar.md
+    titulo: "Argumentar: concessão e contraste"
+  - arquivo: 04-escrita-formal.md
+    titulo: "Escrita formal: relatórios, propostas e e-mails"
+  - arquivo: 05-enfase.md
+    titulo: "Ênfase: cleft sentences e inversão"
+  - arquivo: 06-hipoteses.md
+    titulo: Condicionais mistas e hipóteses
+  - arquivo: 07-fluencia-conversa.md
+    titulo: "Fluência: marcadores, interrupções e small talk"

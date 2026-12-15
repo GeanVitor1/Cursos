@@ -1,8 +1,12 @@
 # yaml-language-server: $schema=../schemas/trilha.schema.json
 id: ingles
 titulo: Inglês
-descricao: Do zero à conversa do dia a dia, nível por nível, acompanhando o intercâmbio do Lucas em Londres. Cada tela tem a voz em inglês, prática e situações reais.
+descricao: Do zero ao inglês fluente, nível por nível, acompanhando o intercâmbio do Lucas em Londres. Cada tela tem a voz em inglês, prática e situações reais.
 academia: idiomas
 cursos:
   - ingles-a1
   - ingles-a2
+  - ingles-b1
+  - ingles-b2
+  - ingles-c1
+  - ingles-c2

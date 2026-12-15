@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schemas/curso.schema.json
+id: ingles-c2
+titulo: "Inglês · Nível 6: C2 Fluente"
+descricao: Para quem já concluiu o C1 e quer usar o inglês com a naturalidade de quem vive nele. Agora em casa em Londres, o Lucas entende a ironia britânica, escolhe a palavra exata, acompanha a fala rápida e os sotaques, domina expressões com nuance, dá uma palestra numa conferência, conduz conversas delicadas e escreve textos curtos e persuasivos.
+versao: "1.0"
+publico: ambos
+competencias:
+  - ingles
+duracaoMinutos: 255
+xp: 600
+aoPublicarNovaVersao: manter
+modulos:
+  - arquivo: 01-ironia-britanica.md
+    titulo: "Ironia e understatement britânicos"
+  - arquivo: 02-colocacoes.md
+    titulo: "Colocações e a palavra exata"
+  - arquivo: 03-fala-rapida-sotaques.md
+    titulo: "Fala rápida e sotaques"
+  - arquivo: 04-expressoes-nuances.md
+    titulo: "Expressões e phrasal verbs com nuance"
+  - arquivo: 05-persuasao-palestra.md
+    titulo: "Persuasão: a palestra na conferência"
+  - arquivo: 06-conversas-delicadas.md
+    titulo: "Conversas delicadas"
+  - arquivo: 07-estilo-escrita.md
+    titulo: "Estilo na escrita"

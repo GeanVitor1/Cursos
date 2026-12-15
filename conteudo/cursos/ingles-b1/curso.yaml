@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schemas/curso.schema.json
+id: ingles-b1
+titulo: "Inglês · Nível 3: B1 Intermediário"
+descricao: Para quem já concluiu o A2 e quer conversar de verdade. No terceiro mês, o Lucas recebe uma proposta para ficar em Londres e aprende a dar opinião, pensar em hipóteses com if, contar histórias, comparar a vida de antes com a de agora, resolver problemas no apartamento novo e escrever e-mails de trabalho.
+versao: "1.0"
+publico: ambos
+competencias:
+  - ingles
+duracaoMinutos: 240
+xp: 450
+aoPublicarNovaVersao: manter
+modulos:
+  - arquivo: 01-opiniao.md
+    titulo: "Dar opinião: concordar e discordar"
+  - arquivo: 02-condicional-real.md
+    titulo: "If e will: o que vai acontecer se..."
+  - arquivo: 03-condicional-hipotese.md
+    titulo: "If e would: e se fosse diferente?"
+  - arquivo: 04-historias.md
+    titulo: "Contando histórias: was doing e when"
+  - arquivo: 05-used-to.md
+    titulo: "Antes e agora: used to"
+  - arquivo: 06-problemas.md
+    titulo: Explicando problemas e pedindo ajuda
+  - arquivo: 07-emails-reunioes.md
+    titulo: "Trabalho: e-mails e reuniões"

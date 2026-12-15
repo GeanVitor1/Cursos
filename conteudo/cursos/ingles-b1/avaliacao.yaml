@@ -1,0 +1,298 @@
+# yaml-language-server: $schema=../../schemas/avaliacao.schema.json
+notaMinima: 70
+questoesPorTentativa: 16
+embaralharQuestoes: true
+embaralharAlternativas: true
+topicos:
+  - id: opiniao
+    titulo: Dar opinião, concordar e discordar
+    modulo: 01-opiniao.md
+  - id: condicional-real
+    titulo: if + presente e will
+    modulo: 02-condicional-real.md
+  - id: condicional-hipotese
+    titulo: if + passado e would
+    modulo: 03-condicional-hipotese.md
+  - id: historias
+    titulo: Passado contínuo e histórias
+    modulo: 04-historias.md
+  - id: used-to
+    titulo: used to e get used to
+    modulo: 05-used-to.md
+  - id: problemas
+    titulo: Explicar problemas e pedir ajuda
+    modulo: 06-problemas.md
+  - id: trabalho
+    titulo: E-mails e reuniões
+    modulo: 07-emails-reunioes.md
+questoes:
+  - id: agree-with
+    topico: opiniao
+    enunciado: Como se diz **"Eu concordo com você"**?
+    alternativas:
+      - texto: I agree with you.
+        correta: true
+      - texto: I am agree with you.
+      - texto: I agree to you.
+      - texto: I'm agreeing you.
+  - id: think-so
+    topico: opiniao
+    enunciado: Como se diz **"Acho que sim"**?
+    alternativas:
+      - texto: I think so.
+        correta: true
+      - texto: I think yes.
+      - texto: I think it.
+      - texto: I so think.
+  - id: dont-think
+    topico: opiniao
+    enunciado: Qual é o jeito mais natural de dizer **"Não acho que seja uma boa ideia"**?
+    alternativas:
+      - texto: I don't think it's a good idea.
+        correta: true
+      - texto: I think no it's a good idea.
+      - texto: I not think it's a good idea.
+      - texto: I am not think it's a good idea.
+  - id: discordar-educado
+    topico: opiniao
+    enunciado: Qual frase discorda **com educação** numa reunião?
+    alternativas:
+      - texto: I see your point, but I'm not so sure.
+        correta: true
+      - texto: No, you're wrong.
+      - texto: That's stupid.
+      - texto: I disagree you.
+  - id: if-presente
+    topico: condicional-real
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: If it rains, we'll stay at home.
+        correta: true
+      - texto: If it will rain, we'll stay at home.
+      - texto: If it rains, we would stayed at home.
+      - texto: If it will rain, we stay at home.
+  - id: unless
+    topico: condicional-real
+    enunciado: "**I'll go unless it rains** quer dizer:"
+    alternativas:
+      - texto: Eu vou, a não ser que chova.
+        correta: true
+      - texto: Eu vou só se chover.
+      - texto: Eu não vou porque está chovendo.
+      - texto: Eu fui, mesmo com chuva.
+  - id: when-call
+    topico: condicional-real
+    enunciado: "Complete: **Call me ___ you arrive.** (quando, é certo que a pessoa vai chegar)"
+    alternativas:
+      - texto: when
+        correta: true
+      - texto: unless
+      - texto: if not
+      - texto: while
+  - id: if-were-you
+    topico: condicional-hipotese
+    enunciado: Qual é o jeito clássico de dar um conselho?
+    alternativas:
+      - texto: If I were you, I'd accept the job.
+        correta: true
+      - texto: If I am you, I'll accept the job.
+      - texto: If I would be you, I'd accept the job.
+      - texto: If I were you, I accept the job.
+  - id: won-lottery
+    topico: condicional-hipotese
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: If I won the lottery, I would buy a house.
+        correta: true
+      - texto: If I would win the lottery, I would buy a house.
+      - texto: If I won the lottery, I will buy a house.
+      - texto: If I win the lottery, I would bought a house.
+  - id: what-would
+    topico: condicional-hipotese
+    enunciado: Como se pergunta **"O que você faria?"**
+    alternativas:
+      - texto: What would you do?
+        correta: true
+      - texto: What will you did?
+      - texto: What you would do?
+      - texto: What do you would?
+  - id: could-hipotese
+    topico: condicional-hipotese
+    enunciado: "Complete: **If I ___ live anywhere, I'd live in London.** (pudesse)"
+    alternativas:
+      - texto: could
+        correta: true
+      - texto: can
+      - texto: will
+      - texto: would can
+  - id: was-reading-when
+    topico: historias
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I was reading when the train stopped.
+        correta: true
+      - texto: I read when the train was stop.
+      - texto: I was read when the train stopped.
+      - texto: I reading when the train stopped.
+  - id: were-waiting
+    topico: historias
+    enunciado: "Complete: **While we ___ waiting, a man started singing.**"
+    alternativas:
+      - texto: were
+        correta: true
+      - texto: was
+      - texto: are
+      - texto: did
+  - id: in-the-end
+    topico: historias
+    enunciado: Qual expressão quer dizer **"no fim das contas"**?
+    alternativas:
+      - texto: in the end
+        correta: true
+      - texto: at first
+      - texto: suddenly
+      - texto: at the end of
+  - id: used-to-afirmativo
+    topico: used-to
+    enunciado: Como se diz **"Eu morava em Belo Horizonte"**?
+    alternativas:
+      - texto: I used to live in Belo Horizonte.
+        correta: true
+      - texto: I use to live in Belo Horizonte.
+      - texto: I used to lived in Belo Horizonte.
+      - texto: I am used to live in Belo Horizonte.
+  - id: didnt-use-to
+    topico: used-to
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I didn't use to drink tea.
+        correta: true
+      - texto: I didn't used to drink tea.
+      - texto: I don't used to drink tea.
+      - texto: I not used to drink tea.
+  - id: getting-used
+    topico: used-to
+    enunciado: Como se diz **"Estou me acostumando com a chuva"**?
+    alternativas:
+      - texto: I'm getting used to the rain.
+        correta: true
+      - texto: I used to the rain.
+      - texto: I'm used to rain now yesterday.
+      - texto: I get use the rain.
+  - id: isnt-working
+    topico: problemas
+    enunciado: Como se diz **"O aquecimento não está funcionando"**?
+    alternativas:
+      - texto: The heating isn't working.
+        correta: true
+      - texto: The heating isn't work.
+      - texto: The heating not working.
+      - texto: The heating doesn't working.
+  - id: keeps-dropping
+    topico: problemas
+    enunciado: "Complete: **The Wi-Fi keeps ___.** (fica caindo)"
+    alternativas:
+      - texto: dropping
+        correta: true
+      - texto: drop
+      - texto: to drop
+      - texto: dropped
+  - id: wondering
+    topico: problemas
+    enunciado: Qual é o pedido **mais educado**?
+    alternativas:
+      - texto: I was wondering if you could help me.
+        correta: true
+      - texto: You must help me.
+      - texto: Help me now.
+      - texto: I wonder you help me.
+  - id: have-you-tried
+    topico: problemas
+    enunciado: "Complete: **Have you tried ___ it?** (reiniciar)"
+    alternativas:
+      - texto: restarting
+        correta: true
+      - texto: restart
+      - texto: to restarted
+      - texto: restarted
+  - id: looking-forward
+    topico: trabalho
+    enunciado: Qual fechamento de e-mail está certo?
+    alternativas:
+      - texto: Looking forward to hearing from you.
+        correta: true
+      - texto: Looking forward to hear from you.
+      - texto: Looking forward hearing you.
+      - texto: Look forward to heard from you.
+  - id: attached
+    topico: trabalho
+    enunciado: Qual frase formal apresenta um **anexo**?
+    alternativas:
+      - texto: Please find attached the report.
+        correta: true
+      - texto: Please find the report attaching.
+      - texto: Here attach the report.
+      - texto: Find attach please the report.
+  - id: repetir
+    topico: trabalho
+    enunciado: Numa reunião, você não entendeu a data. O que diz?
+    alternativas:
+      - texto: Sorry, could you repeat the date?
+        correta: true
+      - texto: What? Say again.
+      - texto: Sorry, could you repeat me the date?
+      - texto: Repeat the date.
+  - id: how-about
+    topico: trabalho
+    enunciado: "Complete a sugestão: **How about ___ the work into two parts?**"
+    alternativas:
+      - texto: splitting
+        correta: true
+      - texto: split
+      - texto: to split
+      - texto: we split
+  - id: tom-colega
+    topico: trabalho
+    enunciado: Qual mensagem tem o tom certo para um **colega próximo**?
+    alternativas:
+      - texto: "Hi Jake, can you check the file? Thanks!"
+        correta: true
+      - texto: "Dear Mr Jake, I am writing to request a verification."
+      - texto: "Jake. Check file."
+      - texto: "To whom it may concern, check the file."
+  - id: writing-to
+    topico: trabalho
+    enunciado: Como começa a frase que explica o **motivo** do e-mail?
+    alternativas:
+      - texto: I'm writing to...
+        correta: true
+      - texto: I write for...
+      - texto: I'm writing for to...
+      - texto: I wrote to...
+  - id: by-friday
+    topico: trabalho
+    enunciado: "**Send it by Friday** quer dizer:"
+    alternativas:
+      - texto: Mande até sexta, no máximo.
+        correta: true
+      - texto: Mande depois de sexta.
+      - texto: Mande toda sexta.
+      - texto: Mande na sexta à noite, perto da sexta.
+  - id: because-so
+    topico: opiniao
+    enunciado: "Complete: **The rent is high, ___ I need a good salary.**"
+    alternativas:
+      - texto: so
+        correta: true
+      - texto: because
+      - texto: unless
+      - texto: although because
+  - id: right
+    topico: opiniao
+    enunciado: Como se diz **"Você tem razão"**?
+    alternativas:
+      - texto: You're right.
+        correta: true
+      - texto: You have reason.
+      - texto: You are reason.
+      - texto: You have right.

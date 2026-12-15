@@ -1,0 +1,298 @@
+# yaml-language-server: $schema=../../schemas/avaliacao.schema.json
+notaMinima: 70
+questoesPorTentativa: 16
+embaralharQuestoes: true
+embaralharAlternativas: true
+topicos:
+  - id: ironia
+    titulo: Ironia e understatement britânicos
+    modulo: 01-ironia-britanica.md
+  - id: colocacoes
+    titulo: Colocações e a palavra exata
+    modulo: 02-colocacoes.md
+  - id: fala-rapida
+    titulo: Fala rápida e sotaques
+    modulo: 03-fala-rapida-sotaques.md
+  - id: expressoes
+    titulo: Expressões e phrasal verbs com nuance
+    modulo: 04-expressoes-nuances.md
+  - id: persuasao
+    titulo: Persuasão e palestra
+    modulo: 05-persuasao-palestra.md
+  - id: conversas-delicadas
+    titulo: Conversas delicadas
+    modulo: 06-conversas-delicadas.md
+  - id: estilo
+    titulo: Estilo na escrita
+    modulo: 07-estilo-escrita.md
+questoes:
+  - id: not-bad-at-all
+    topico: ironia
+    enunciado: "Depois da sua apresentação, uma colega britânica diz **Not bad at all**. O que ela quer dizer?"
+    alternativas:
+      - texto: Gostou muito.
+        correta: true
+      - texto: Achou ruim, mas não quer dizer.
+      - texto: Achou apenas razoável.
+      - texto: Não prestou atenção.
+  - id: quite-good
+    topico: ironia
+    enunciado: No inglês britânico, **The report is quite good** costuma querer dizer...
+    alternativas:
+      - texto: que o relatório é razoável e poderia melhorar.
+        correta: true
+      - texto: que o relatório é excelente.
+      - texto: que o relatório está péssimo.
+      - texto: que o relatório está pronto para enviar.
+  - id: greatest-respect
+    topico: ironia
+    enunciado: "Numa reunião, alguém começa com **With the greatest respect...**. O que vem a seguir?"
+    alternativas:
+      - texto: Uma discordância forte.
+        correta: true
+      - texto: Um elogio sincero.
+      - texto: Um agradecimento.
+      - texto: Uma pergunta neutra.
+  - id: might-want-to
+    topico: ironia
+    enunciado: "A sua chefe escreve **You might want to check the figures**. O que você deve fazer?"
+    alternativas:
+      - texto: Conferir os números, porque é um pedido.
+        correta: true
+      - texto: Nada, porque é só uma sugestão opcional.
+      - texto: Responder que os números estão certos.
+      - texto: Pedir que ela mesma confira.
+  - id: suavizar-critica
+    topico: ironia
+    enunciado: Qual frase critica o plano do jeito mais britânico?
+    alternativas:
+      - texto: I'm not entirely convinced.
+        correta: true
+      - texto: This plan is wrong.
+      - texto: I totally disagree with you.
+      - texto: That's a stupid idea.
+  - id: make-mistake
+    topico: colocacoes
+    enunciado: Como se diz **"cometemos um erro"** de forma natural?
+    alternativas:
+      - texto: We made a mistake.
+        correta: true
+      - texto: We did a mistake.
+      - texto: We took a mistake.
+      - texto: We had a mistake.
+  - id: heavy-rain
+    topico: colocacoes
+    enunciado: "Complete de forma natural: There was ___ rain last night."
+    alternativas:
+      - texto: heavy
+        correta: true
+      - texto: strong
+      - texto: big
+      - texto: hard-working
+  - id: meet-deadline
+    topico: colocacoes
+    enunciado: Qual frase quer dizer **"vamos cumprir o prazo"**?
+    alternativas:
+      - texto: We'll meet the deadline.
+        correta: true
+      - texto: We'll make the deadline longer.
+      - texto: We'll do the deadline.
+      - texto: We'll fulfil the deadline time.
+  - id: raise-concern
+    topico: colocacoes
+    enunciado: "Complete: I'd like to ___ a concern about the budget."
+    alternativas:
+      - texto: raise
+        correta: true
+      - texto: rise
+      - texto: lift
+      - texto: grow
+  - id: gonna
+    topico: fala-rapida
+    enunciado: Você ouve **I'm gonna call you**. Qual é a forma completa?
+    alternativas:
+      - texto: I'm going to call you.
+        correta: true
+      - texto: I'm gone to call you.
+      - texto: I'm going call you.
+      - texto: I want to call you.
+  - id: dunno
+    topico: fala-rapida
+    enunciado: O que quer dizer **I dunno**?
+    alternativas:
+      - texto: Eu não sei.
+        correta: true
+      - texto: Eu sei.
+      - texto: Eu fiz.
+      - texto: Eu não fiz.
+  - id: djuwanna
+    topico: fala-rapida
+    enunciado: Alguém diz bem rápido **Djuwanna come?**. Qual é a pergunta?
+    alternativas:
+      - texto: Do you want to come?
+        correta: true
+      - texto: Did you want to come?
+      - texto: Do you know when to come?
+      - texto: Did you come?
+  - id: wee-glasgow
+    topico: fala-rapida
+    enunciado: Em Glasgow, **a wee problem** é...
+    alternativas:
+      - texto: um problema pequeno.
+        correta: true
+      - texto: um problema grave.
+      - texto: um problema antigo.
+      - texto: um problema de outra pessoa.
+  - id: brew-manchester
+    topico: fala-rapida
+    enunciado: "No norte da Inglaterra, alguém pergunta **Fancy a brew?**. O que está oferecendo?"
+    alternativas:
+      - texto: Uma xícara de chá.
+        correta: true
+      - texto: Uma cerveja.
+      - texto: Uma carona.
+      - texto: Um lanche.
+  - id: bring-up
+    topico: expressoes
+    enunciado: Qual frase quer dizer **"eu toquei no assunto do preço"**?
+    alternativas:
+      - texto: I brought up the price.
+        correta: true
+      - texto: I brought about the price.
+      - texto: I put up with the price.
+      - texto: I played down the price.
+  - id: pronome-meio
+    topico: expressoes
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I brought it up at the meeting.
+        correta: true
+      - texto: I brought up it at the meeting.
+      - texto: I brought it about up at the meeting.
+      - texto: I up brought it at the meeting.
+  - id: put-up-with
+    topico: expressoes
+    enunciado: "Complete: I can't put up ___ this noise."
+    alternativas:
+      - texto: with
+        correta: true
+      - texto: to
+      - texto: on
+      - texto: for
+  - id: sit-on-fence
+    topico: expressoes
+    enunciado: O que quer dizer **to sit on the fence**?
+    alternativas:
+      - texto: Ficar em cima do muro, sem tomar partido.
+        correta: true
+      - texto: Defender uma posição com firmeza.
+      - texto: Fazer as coisas de qualquer jeito.
+      - texto: Descansar depois de um trabalho.
+  - id: come-across
+    topico: expressoes
+    enunciado: "**He came across as very confident** quer dizer..."
+    alternativas:
+      - texto: Ele passou a impressão de ser muito confiante.
+        correta: true
+      - texto: Ele encontrou uma pessoa muito confiante.
+      - texto: Ele atravessou a sala com confiança.
+      - texto: Ele ficou menos confiante.
+  - id: regra-de-tres
+    topico: persuasao
+    enunciado: Qual frase usa a **regra de três**?
+    alternativas:
+      - texto: It's faster, cheaper and safer.
+        correta: true
+      - texto: It's faster and cheaper.
+      - texto: It's much, much faster.
+      - texto: It's faster than the old method.
+  - id: concessao
+    topico: persuasao
+    enunciado: Qual resposta a uma crítica usa **concessão** para convencer?
+    alternativas:
+      - texto: Granted, it costs more upfront. But it pays for itself within a year.
+        correta: true
+      - texto: No, it isn't expensive.
+      - texto: You're right, it's too expensive.
+      - texto: Trust me, it's really good.
+  - id: pergunta-retorica
+    topico: persuasao
+    enunciado: Numa palestra, para que serve a pergunta **So what does this mean for you?**
+    alternativas:
+      - texto: Criar curiosidade antes de o palestrante dar a resposta.
+        correta: true
+      - texto: Pedir que a plateia responda em voz alta.
+      - texto: Encerrar a palestra.
+      - texto: Mudar de assunto.
+  - id: fechamento
+    topico: persuasao
+    enunciado: Qual é o melhor fechamento para uma palestra?
+    alternativas:
+      - texto: So here's my challenge to you. Try it for one week.
+        correta: true
+      - texto: That's all, I think.
+      - texto: OK, I've finished. Any questions?
+      - texto: Sorry it was so long.
+  - id: feedback-negativo
+    topico: conversas-delicadas
+    enunciado: Qual é o melhor jeito de dar um feedback negativo sobre um relatório?
+    alternativas:
+      - texto: There's a lot of good work here. I think the conclusion needs more data.
+        correta: true
+      - texto: The conclusion is weak.
+      - texto: It's perfect, don't change anything.
+      - texto: Obviously the conclusion is wrong.
+  - id: dizer-nao
+    topico: conversas-delicadas
+    enunciado: Qual resposta recusa um pedido com clareza e tato?
+    alternativas:
+      - texto: I'd love to help, but I can't take that on this week. Could we look at it on Monday?
+        correta: true
+      - texto: No. I'm busy.
+      - texto: Maybe, I'll see.
+      - texto: Sorry, sorry, I'm so sorry, I can't.
+  - id: discordar-senior
+    topico: conversas-delicadas
+    enunciado: O diretor quer lançar antes dos testes. Qual resposta discorda com respeito?
+    alternativas:
+      - texto: I can see the appeal, but I'm concerned we haven't finished testing.
+        correta: true
+      - texto: That's a terrible idea.
+      - texto: Of course, whatever you think is best.
+      - texto: With all due respect, you don't understand the product.
+  - id: desculpa-certa
+    topico: conversas-delicadas
+    enunciado: Qual desculpa por um atraso é a mais adequada no trabalho?
+    alternativas:
+      - texto: The report was late, and that's on me. You'll have it by 3 pm today.
+        correta: true
+      - texto: Sorry, sorry, I'm so sorry, I'm really sorry.
+      - texto: It wasn't really my fault.
+      - texto: Sorry to bother you, sorry for the delay, sorry.
+  - id: per-my-last-email
+    topico: estilo
+    enunciado: Qual frase é a melhor alternativa a **Per my last email**?
+    alternativas:
+      - texto: As I mentioned on Monday...
+        correta: true
+      - texto: As previously stated...
+      - texto: Not sure if you even read my email...
+      - texto: Once again, as I already said...
+  - id: concisao
+    topico: estilo
+    enunciado: Qual é a forma concisa de **due to the fact that**?
+    alternativas:
+      - texto: because
+        correta: true
+      - texto: in order to
+      - texto: owing to the fact that
+      - texto: in view of the fact that
+  - id: voz-ativa
+    topico: estilo
+    enunciado: Qual versão é a mais clara e afiada?
+    alternativas:
+      - texto: We decided to postpone the launch.
+        correta: true
+      - texto: A decision was made to postpone the launch.
+      - texto: It was decided that the launch would be postponed.
+      - texto: The postponement of the launch was decided upon.

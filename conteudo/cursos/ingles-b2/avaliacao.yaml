@@ -1,0 +1,307 @@
+# yaml-language-server: $schema=../../schemas/avaliacao.schema.json
+notaMinima: 70
+questoesPorTentativa: 16
+embaralharQuestoes: true
+embaralharAlternativas: true
+topicos:
+  - id: ha-quanto-tempo
+    titulo: Present perfect continuous, for e since
+    modulo: 01-ha-quanto-tempo.md
+  - id: voz-passiva
+    titulo: Voz passiva
+    modulo: 02-voz-passiva.md
+  - id: discurso-indireto
+    titulo: Reported speech
+    modulo: 03-discurso-indireto.md
+  - id: phrasal-verbs
+    titulo: Phrasal verbs
+    modulo: 04-phrasal-verbs.md
+  - id: apresentacoes
+    titulo: Apresentações
+    modulo: 05-apresentacoes.md
+  - id: negociar
+    titulo: Debater e negociar
+    modulo: 06-negociar.md
+  - id: arrependimentos
+    titulo: Third conditional e should have
+    modulo: 07-arrependimentos.md
+questoes:
+  - id: ppc-two-months
+    topico: ha-quanto-tempo
+    enunciado: Como se diz **"Eu trabalho aqui há dois meses"**?
+    alternativas:
+      - texto: I've been working here for two months.
+        correta: true
+      - texto: I'm working here for two months.
+      - texto: I work here since two months.
+      - texto: I've been work here for two months.
+  - id: since-march
+    topico: ha-quanto-tempo
+    enunciado: "Complete: I've been living in London ___ March."
+    alternativas:
+      - texto: since
+        correta: true
+      - texto: for
+      - texto: from
+      - texto: ago
+  - id: how-long-question
+    topico: ha-quanto-tempo
+    enunciado: Qual pergunta está certa?
+    alternativas:
+      - texto: How long have you been waiting?
+        correta: true
+      - texto: How long are you waiting since?
+      - texto: How long you have been waiting?
+      - texto: How long have you been wait?
+  - id: stative-know
+    topico: ha-quanto-tempo
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I've known Emma for three months.
+        correta: true
+      - texto: I've been knowing Emma for three months.
+      - texto: I know Emma for three months.
+      - texto: I've known Emma since three months.
+  - id: passive-yesterday
+    topico: voz-passiva
+    enunciado: Como se diz **"O relatório foi enviado ontem"**?
+    alternativas:
+      - texto: The report was sent yesterday.
+        correta: true
+      - texto: The report sent yesterday.
+      - texto: The report was send yesterday.
+      - texto: The report is sent yesterday.
+  - id: passive-has-been
+    topico: voz-passiva
+    enunciado: "Complete o e-mail da loja: Your order has ___ shipped."
+    alternativas:
+      - texto: been
+        correta: true
+      - texto: be
+      - texto: being
+      - texto: was
+  - id: passive-by
+    topico: voz-passiva
+    enunciado: Como se diz **"O app foi feito pelo Jake"**?
+    alternativas:
+      - texto: The app was made by Jake.
+        correta: true
+      - texto: The app was made from Jake.
+      - texto: The app made by Jake.
+      - texto: Jake was made the app.
+  - id: passive-present
+    topico: voz-passiva
+    enunciado: "Os pedidos são enviados toda sexta. Complete: The orders ___ every Friday."
+    alternativas:
+      - texto: are sent
+        correta: true
+      - texto: is sent
+      - texto: are send
+      - texto: sent
+  - id: reported-said
+    topico: discurso-indireto
+    enunciado: O Daniel disse **"I am happy with the project."** Como contar isso depois?
+    alternativas:
+      - texto: He said he was happy with the project.
+        correta: true
+      - texto: He said me he was happy with the project.
+      - texto: He told he was happy with the project.
+      - texto: He said he is happy with the project yesterday.
+  - id: reported-will
+    topico: discurso-indireto
+    enunciado: A Emma disse **"I will call you."** Como o Lucas conta?
+    alternativas:
+      - texto: Emma told me she would call me.
+        correta: true
+      - texto: Emma said me she would call me.
+      - texto: Emma told me she will called me.
+      - texto: Emma told she would call me.
+  - id: reported-question
+    topico: discurso-indireto
+    enunciado: O cliente perguntou **"Where do you live?"** Como contar?
+    alternativas:
+      - texto: He asked where I lived.
+        correta: true
+      - texto: He asked where did I live.
+      - texto: He asked where do I live.
+      - texto: He asked if where I lived.
+  - id: reported-request
+    topico: discurso-indireto
+    enunciado: O Jake disse **"Don't forget the meeting."** Como contar?
+    alternativas:
+      - texto: Jake told me not to forget the meeting.
+        correta: true
+      - texto: Jake told me don't forget the meeting.
+      - texto: Jake said me not to forget the meeting.
+      - texto: Jake told me to not forgot the meeting.
+  - id: phrasal-put-off
+    topico: phrasal-verbs
+    enunciado: O que quer dizer **put off** em **Let's put off the meeting**?
+    alternativas:
+      - texto: adiar
+        correta: true
+      - texto: cancelar para sempre
+      - texto: começar
+      - texto: desligar
+  - id: phrasal-set-it-up
+    topico: phrasal-verbs
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I'll set it up now.
+        correta: true
+      - texto: I'll set up it now.
+      - texto: I'll it set up now.
+      - texto: I'll set now it up.
+  - id: phrasal-look-into
+    topico: phrasal-verbs
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I'll look into it.
+        correta: true
+      - texto: I'll look it into.
+      - texto: I'll into look it.
+      - texto: I'll look into.
+  - id: phrasal-run-out
+    topico: phrasal-verbs
+    enunciado: Como se diz **"Ficamos sem café"**?
+    alternativas:
+      - texto: We've run out of coffee.
+        correta: true
+      - texto: We've run off coffee.
+      - texto: We've run out from coffee.
+      - texto: We've ran out coffee.
+  - id: present-start
+    topico: apresentacoes
+    enunciado: Qual frase abre bem uma apresentação?
+    alternativas:
+      - texto: Today I'm going to talk about our results.
+        correta: true
+      - texto: Today I talk you about our results.
+      - texto: Today I'm going to speak you our results.
+      - texto: Today I will to talk about our results.
+  - id: present-moving-on
+    topico: apresentacoes
+    enunciado: Qual frase serve para mudar de parte na apresentação?
+    alternativas:
+      - texto: Moving on to our plans for next year.
+        correta: true
+      - texto: To sum up our plans for next year.
+      - texto: Any questions about next year?
+      - texto: Let me get back to you on next year.
+  - id: present-sum-up
+    topico: apresentacoes
+    enunciado: Como se diz **"Resumindo, foi um ótimo trimestre"**?
+    alternativas:
+      - texto: To sum up, it was a great quarter.
+        correta: true
+      - texto: To resume, it was a great quarter.
+      - texto: Resuming, it was a great quarter.
+      - texto: To summing, it was a great quarter.
+  - id: present-get-back
+    topico: apresentacoes
+    enunciado: O cliente faz uma pergunta que você não sabe responder na hora. O que dizer?
+    alternativas:
+      - texto: Can I get back to you on that?
+        correta: true
+      - texto: Can I return you on that?
+      - texto: I don't know. Next question.
+      - texto: Can I come back you on that?
+  - id: present-went-up
+    topico: apresentacoes
+    enunciado: A linha do gráfico sobe em março. Qual frase descreve isso?
+    alternativas:
+      - texto: Sales went up in March.
+        correta: true
+      - texto: Sales went down in March.
+      - texto: Sales goed up in March.
+      - texto: Sales were gone up in March.
+  - id: negotiate-disagree
+    topico: negociar
+    enunciado: Qual é a forma mais educada de discordar?
+    alternativas:
+      - texto: I see your point, but I'm not sure I agree.
+        correta: true
+      - texto: I'm not agree with you.
+      - texto: You are wrong.
+      - texto: No, that's a bad idea.
+  - id: negotiate-consider
+    topico: negociar
+    enunciado: Qual é a proposta mais educada?
+    alternativas:
+      - texto: Would you consider five weeks?
+        correta: true
+      - texto: You must accept five weeks.
+      - texto: Do you consider five weeks?
+      - texto: Would you considering five weeks?
+  - id: negotiate-halfway
+    topico: negociar
+    enunciado: O que quer dizer **Why don't we meet halfway?**
+    alternativas:
+      - texto: Que tal chegarmos a um meio-termo?
+        correta: true
+      - texto: Por que não nos encontramos no corredor?
+      - texto: Por que não paramos na metade do trabalho?
+      - texto: Por que não marcamos outra reunião?
+  - id: negotiate-afraid
+    topico: negociar
+    enunciado: Na frase **I'm afraid that's not possible**, o que quer dizer **I'm afraid**?
+    alternativas:
+      - texto: infelizmente
+        correta: true
+      - texto: estou com medo
+      - texto: tenho certeza
+      - texto: talvez
+  - id: negotiate-deadline
+    topico: negociar
+    enunciado: "Complete: With four weeks, we can ___ the deadline."
+    alternativas:
+      - texto: meet
+        correta: true
+      - texto: make
+      - texto: do
+      - texto: win
+  - id: regret-third
+    topico: arrependimentos
+    enunciado: Como se diz **"Se eu tivesse saído mais cedo, teria pegado o trem"**?
+    alternativas:
+      - texto: If I had left earlier, I would have caught the train.
+        correta: true
+      - texto: If I would have left earlier, I would have caught the train.
+      - texto: If I left earlier, I will catch the train.
+      - texto: If I had left earlier, I would caught the train.
+  - id: regret-wish
+    topico: arrependimentos
+    enunciado: Como se diz **"Eu queria ter avisado a Emma"**?
+    alternativas:
+      - texto: I wish I had told Emma.
+        correta: true
+      - texto: I wish I told Emma.
+      - texto: I wish I have told Emma.
+      - texto: I wish I would told Emma.
+  - id: regret-should
+    topico: arrependimentos
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: I should have checked the address.
+        correta: true
+      - texto: I should of checked the address.
+      - texto: I should checked the address.
+      - texto: I should have check the address.
+  - id: regret-shouldnt
+    topico: arrependimentos
+    enunciado: Como se diz **"Eu não devia ter ficado acordado até tão tarde"**?
+    alternativas:
+      - texto: I shouldn't have stayed up so late.
+        correta: true
+      - texto: I didn't should have stayed up so late.
+      - texto: I shouldn't stayed up so late.
+      - texto: I shouldn't have stay up so late.
+  - id: regret-miss
+    topico: arrependimentos
+    enunciado: Como se diz **"Perdi o trem"**?
+    alternativas:
+      - texto: I missed the train.
+        correta: true
+      - texto: I lost the train.
+      - texto: I lose the train.
+      - texto: I have miss the train.

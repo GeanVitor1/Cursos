@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schemas/curso.schema.json
+id: ingles-b2
+titulo: "Inglês · Nível 4: B2 Intermediário avançado"
+descricao: Para quem já concluiu o B1 e quer usar o inglês com segurança no trabalho. Agora contratado em tempo integral na Tidewell, o Lucas conta há quanto tempo faz as coisas, lê e escreve e-mails com voz passiva, repassa o que os outros disseram, entende phrasal verbs, faz uma apresentação, negocia um prazo com um cliente e fala dos próprios arrependimentos.
+versao: "1.0"
+publico: ambos
+competencias:
+  - ingles
+duracaoMinutos: 255
+xp: 450
+aoPublicarNovaVersao: manter
+modulos:
+  - arquivo: 01-ha-quanto-tempo.md
+    titulo: "Há quanto tempo: I've been working"
+  - arquivo: 02-voz-passiva.md
+    titulo: "Voz passiva: was sent, has been done"
+  - arquivo: 03-discurso-indireto.md
+    titulo: "Ele disse que...: reported speech"
+  - arquivo: 04-phrasal-verbs.md
+    titulo: Phrasal verbs no trabalho e no dia a dia
+  - arquivo: 05-apresentacoes.md
+    titulo: "Apresentações: abrir, conduzir e fechar"
+  - arquivo: 06-negociar.md
+    titulo: Debater e negociar com educação
+  - arquivo: 07-arrependimentos.md
+    titulo: "Se eu soubesse: third conditional e should have"

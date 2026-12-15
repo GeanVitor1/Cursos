@@ -1,0 +1,325 @@
+# yaml-language-server: $schema=../../schemas/avaliacao.schema.json
+notaMinima: 70
+questoesPorTentativa: 16
+embaralharQuestoes: true
+embaralharAlternativas: true
+topicos:
+  - id: idioms
+    titulo: Idioms e nuance
+    modulo: 01-expressoes-idiomaticas.md
+  - id: suavizar
+    titulo: Suavizar e soar diplomático
+    modulo: 02-suavizar.md
+  - id: argumentar
+    titulo: Concessão e contraste
+    modulo: 03-argumentar.md
+  - id: escrita-formal
+    titulo: Escrita formal
+    modulo: 04-escrita-formal.md
+  - id: enfase
+    titulo: Cleft sentences e inversão
+    modulo: 05-enfase.md
+  - id: hipoteses
+    titulo: Condicionais mistas e hipóteses
+    modulo: 06-hipoteses.md
+  - id: fluencia
+    titulo: Marcadores e troca de vez na conversa
+    modulo: 07-fluencia-conversa.md
+questoes:
+  - id: idiom-ball-court
+    topico: idioms
+    enunciado: "A Emma diz ao Lucas: **The ball is in your court.** O que ela quer dizer?"
+    alternativas:
+      - texto: A próxima ação é do Lucas.
+        correta: true
+      - texto: O projeto voltou à estaca zero.
+      - texto: O Lucas precisa descansar.
+      - texto: A Emma vai decidir sozinha.
+  - id: idiom-same-page
+    topico: idioms
+    enunciado: Qual frase usa o idiom corretamente?
+    alternativas:
+      - texto: Let's make sure we're all on the same page.
+        correta: true
+      - texto: Let's make sure we're all on the same paper.
+      - texto: Let's make sure we're all in the same pages.
+      - texto: Let's make sure we're all at the same sheet.
+  - id: idiom-under-weather
+    topico: idioms
+    enunciado: Como se diz **"Estou um pouco indisposto hoje"** com um idiom?
+    alternativas:
+      - texto: I'm a bit under the weather today.
+        correta: true
+      - texto: I'm a bit below the weather today.
+      - texto: I'm a bit under the rain today.
+      - texto: I'm a bit over the weather today.
+  - id: idiom-registro
+    topico: idioms
+    enunciado: Em qual situação **"It was a piece of cake"** soa natural?
+    alternativas:
+      - texto: Contando a um amigo no pub que a primeira tarefa foi fácil.
+        correta: true
+      - texto: No relatório formal para a diretoria.
+      - texto: No e-mail de proposta para um cliente novo.
+      - texto: Na ata oficial da reunião do conselho.
+  - id: hedge-diplomatico
+    topico: suavizar
+    enunciado: Qual é a forma mais diplomática de dizer a um cliente que o prazo não dá?
+    alternativas:
+      - texto: That might be a little ambitious.
+        correta: true
+      - texto: That's impossible.
+      - texto: You're wrong about the deadline.
+      - texto: That could perhaps possibly be slightly ambitious, arguably.
+  - id: hedge-worth
+    topico: suavizar
+    enunciado: "Complete: It might be worth ___ the timeline."
+    alternativas:
+      - texto: revisiting
+        correta: true
+      - texto: revisit
+      - texto: to revisit
+      - texto: revisited
+  - id: hedge-seem
+    topico: suavizar
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: It seems that the budget is slightly too low.
+        correta: true
+      - texto: It is seem that the budget is slightly too low.
+      - texto: It's seems that the budget is slightly too low.
+      - texto: It seeming that the budget is slightly too low.
+  - id: hedge-fatos
+    topico: suavizar
+    enunciado: "Segundo a Emma, o que deve ser suavizado num relatório?"
+    alternativas:
+      - texto: Opiniões e críticas, não os dados comprovados.
+        correta: true
+      - texto: Todas as frases, inclusive os números.
+      - texto: Só os números, para não parecer arrogante.
+      - texto: Nada, relatório é sempre direto.
+  - id: hedge-discordar
+    topico: suavizar
+    enunciado: Qual frase reconhece o ponto do outro antes de discordar?
+    alternativas:
+      - texto: "That's a fair point, but I'm not sure it's the best option."
+        correta: true
+      - texto: That's wrong, and it's not the best option.
+      - texto: "I'm sure that's not the best option."
+      - texto: No. It's not the best option.
+  - id: arg-although
+    topico: argumentar
+    enunciado: "Complete: ___ the app is ready, we need more tests."
+    alternativas:
+      - texto: Although
+        correta: true
+      - texto: Despite
+      - texto: In spite of
+      - texto: Despite of
+  - id: arg-despite
+    topico: argumentar
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: Despite the delay, the client is happy.
+        correta: true
+      - texto: Despite of the delay, the client is happy.
+      - texto: Despite the delay was long, the client is happy.
+      - texto: In spite the delay, the client is happy.
+  - id: arg-whereas
+    topico: argumentar
+    enunciado: Qual conector compara dois lados diferentes numa frase só? **Jake prioritises speed, ___ I prioritise quality.**
+    alternativas:
+      - texto: whereas
+        correta: true
+      - texto: despite
+      - texto: in spite of
+      - texto: admittedly
+  - id: arg-despite-ing
+    topico: argumentar
+    enunciado: "Complete: Despite ___ less time, we finished the tests."
+    alternativas:
+      - texto: having
+        correta: true
+      - texto: we had
+      - texto: have
+      - texto: to have
+  - id: arg-passos
+    topico: argumentar
+    enunciado: Qual é a ordem de um argumento em três passos?
+    alternativas:
+      - texto: Reconhecer o outro lado, contrastar e propor.
+        correta: true
+      - texto: Propor, contrastar e reconhecer o outro lado.
+      - texto: Contrastar, propor e só então ouvir o outro lado.
+      - texto: Propor e repetir a proposta até o outro aceitar.
+  - id: formal-phrasal
+    topico: escrita-formal
+    enunciado: Num relatório formal, qual verbo substitui **put off**?
+    alternativas:
+      - texto: postpone
+        correta: true
+      - texto: put away
+      - texto: cancel out
+      - texto: get off
+  - id: formal-nominal
+    topico: escrita-formal
+    enunciado: Qual frase usa nominalização?
+    alternativas:
+      - texto: There has been a significant improvement in performance.
+        correta: true
+      - texto: The app got a lot better.
+      - texto: We improved the app a lot.
+      - texto: The app is way better now.
+  - id: formal-linker
+    topico: escrita-formal
+    enunciado: "Complete a proposta: ___ the test results, we propose a two-week delay."
+    alternativas:
+      - texto: In light of
+        correta: true
+      - texto: Furthermore
+      - texto: Whereas
+      - texto: Having said that
+  - id: formal-email-fecho
+    topico: escrita-formal
+    enunciado: Qual fechamento cabe num e-mail formal para a diretora?
+    alternativas:
+      - texto: Kind regards,
+        correta: true
+      - texto: Cheers,
+      - texto: See ya,
+      - texto: Thanks a mil,
+  - id: formal-email-pedido
+    topico: escrita-formal
+    enunciado: Qual é o pedido mais formal?
+    alternativas:
+      - texto: I would be grateful if you could review it by Friday.
+        correta: true
+      - texto: Can you check it by Friday?
+      - texto: "Check it by Friday, OK?"
+      - texto: "We're gonna need it checked by Friday."
+  - id: enfase-what
+    topico: enfase
+    enunciado: Qual frase dá ênfase a **more time**?
+    alternativas:
+      - texto: What we need is more time.
+        correta: true
+      - texto: Which we need is more time.
+      - texto: What we need more time.
+      - texto: That we need is more time.
+  - id: enfase-it-was
+    topico: enfase
+    enunciado: "Complete para corrigir a Rachel: Actually, it was Emma ___ found the bug."
+    alternativas:
+      - texto: who
+        correta: true
+      - texto: which
+      - texto: what
+      - texto: whose
+  - id: enfase-inversao
+    topico: enfase
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: Never have I seen such a committed team.
+        correta: true
+      - texto: Never I have seen such a committed team.
+      - texto: Never I saw such a committed team.
+      - texto: Never have seen I such a committed team.
+  - id: enfase-not-only
+    topico: enfase
+    enunciado: "Complete: Not only ___ on time, but we also cut costs."
+    alternativas:
+      - texto: did we finish
+        correta: true
+      - texto: we finished
+      - texto: we did finish
+      - texto: did we finished
+  - id: enfase-registro
+    topico: enfase
+    enunciado: Onde a inversão (**Rarely do we...**) soa mais natural?
+    alternativas:
+      - texto: Numa apresentação para a diretoria.
+        correta: true
+      - texto: Numa conversa casual com a Sophie no pub.
+      - texto: Numa mensagem rápida para o Jake.
+      - texto: Pedindo um café no balcão.
+  - id: hip-mista
+    topico: hipoteses
+    enunciado: Como se diz **"Se eu tivesse aceitado aquele emprego, estaria morando no Brasil agora"**?
+    alternativas:
+      - texto: If I had taken that job, I would be living in Brazil now.
+        correta: true
+      - texto: If I took that job, I would have lived in Brazil now.
+      - texto: If I had taken that job, I would have lived in Brazil now.
+      - texto: If I would take that job, I am living in Brazil now.
+  - id: hip-presente-passado
+    topico: hipoteses
+    enunciado: "Complete: If I ___ more patient, I wouldn't have argued with Jake last week."
+    alternativas:
+      - texto: were
+        correta: true
+      - texto: would be
+      - texto: am
+      - texto: will be
+  - id: hip-unless
+    topico: hipoteses
+    enunciado: Qual frase está certa?
+    alternativas:
+      - texto: We'll launch on Monday unless the client objects.
+        correta: true
+      - texto: We'll launch on Monday unless the client doesn't object.
+      - texto: We'll launch on Monday unless the client won't object.
+      - texto: We'll launch on Monday unless not the client objects.
+  - id: hip-if-i-were-you
+    topico: hipoteses
+    enunciado: Qual é a forma padrão de dar conselho?
+    alternativas:
+      - texto: If I were you, I'd talk to Jake.
+        correta: true
+      - texto: If I am you, I'd talk to Jake.
+      - texto: If I would be you, I'd talk to Jake.
+      - texto: If I had been you, I talk to Jake.
+  - id: hip-provided
+    topico: hipoteses
+    enunciado: Em **"We can do it, provided that you send the content by Monday"**, o que **provided that** quer dizer?
+    alternativas:
+      - texto: desde que
+        correta: true
+      - texto: a menos que
+      - texto: mesmo que
+      - texto: caso contrário
+  - id: flu-having-said
+    topico: fluencia
+    enunciado: "Complete: The flat is tiny. ___, it's right next to the station."
+    alternativas:
+      - texto: Having said that
+        correta: true
+      - texto: As I was saying
+      - texto: By the way
+      - texto: Sorry to interrupt
+  - id: flu-interromper
+    topico: fluencia
+    enunciado: Qual é o jeito educado de interromper a Emma numa reunião?
+    alternativas:
+      - texto: Sorry to interrupt, but could I add something?
+        correta: true
+      - texto: Sorry for interrupt, but could I add something?
+      - texto: Wait, wait. I have something.
+      - texto: Stop, Emma. Listen to me.
+  - id: flu-actually
+    topico: fluencia
+    enunciado: O que **actually** quer dizer?
+    alternativas:
+      - texto: na verdade
+        correta: true
+      - texto: atualmente
+      - texto: a propósito
+      - texto: enfim
+  - id: flu-segurar
+    topico: fluencia
+    enunciado: O Jake interrompeu o Lucas no meio do ponto principal. Qual frase segura a vez com educação?
+    alternativas:
+      - texto: If I could just finish my point, Jake.
+        correta: true
+      - texto: Stop, Jake. I'm talking.
+      - texto: Anyway, Jake.
+      - texto: Actually, Jake, go ahead.
